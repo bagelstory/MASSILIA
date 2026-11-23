@@ -37,6 +37,7 @@ Dépôt : `bagelstory/MASSILIA`, branche `j1`. Moteur : **Unity 2022.3 LTS, C#**
 | `24-scenes-personnages-manquants.md` | Scènes E41+ : tous les personnages de 18 et 21 apparaissent dans au moins 2 scènes. |
 | `25-evenements-inspires-du-reel.md` | 30 événements de ville inspirés de faits réels, anonymisés (R01-R30), effets chiffrés. |
 | `26-entites-connues.md` | 24 lieux et institutions connus de Marseille comme décor + registre de réalisme (15 règles). |
+| `27-le-livre.md` | **Le livre du jeu** : le scénario écrit à deux comme un roman, sans toucher au jeu (pas de QCM). Structure et début du prologue. |
 | `BRAINSTORM.txt` | Carnet vivant : directions, idées en vrac, questions ouvertes. À compléter à chaque séance. |
 | `14-fusion-v6.md` | Fusion avec le dossier V6 « MARSEILLE » (`ref/MARSEILLE_GDD_V6.txt`) : prologue à 16-17 ans sans gestion, puis campagne CHOUF dès 18 ans. |
 | `09-campagne-marseille.md` | Ancienne campagne (remplacée) : seuls le tempo et les rangs restent valables. |
