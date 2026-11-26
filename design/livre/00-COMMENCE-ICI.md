@@ -23,6 +23,7 @@ CHOUF est un **jeu de gestion de territoire** noir, 18+, sur la criminalité à 
 | `03-distribution.md` | Les 44 personnages (nom, âge, quartier, rôle, caractère, arc). |
 | `04-plan-des-chapitres.md` | Plan : prologue en 6 chapitres, puis la matière (scènes de référence) des parties I à IV. |
 | `DOSSIER-COMPLET.md` | **Tout en un seul fichier**, à coller ou à joindre d'un coup si tu ne peux pas ouvrir le dépôt. |
+| `DOSSIER-NARRATIF-INTEGRAL.md` | **Version de consolidation du 26 novembre** : arbitrages des QCM, héritage et père biologique, quatre manipulateurs, créanciers, organisations rivales, suite « Le Dernier Royaume » (chapitres 9 à 28) et fin retenue. **Prioritaire** sur les fichiers plus anciens en cas de contradiction (ex. : narration à la première personne masculine, QCM 8). |
 
 ## Pour aller plus loin (dépôt `bagelstory/MASSILIA`, branche `j1`, dossier `design/`)
 `27-le-livre.md` (début du livre déjà écrit), `18` et `21` (fiches complètes des personnages), `22` et `24` (scènes de référence), `25` (événements de ville), `26` (lieux et institutions connus), `20` (conséquences : justice, santé, famille, réputation, dettes), `17` (écriture de Marseille, lexique), `11` (le ton noir et le fil de la dette), `14` (le prologue).
