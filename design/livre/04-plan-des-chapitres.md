@@ -2,56 +2,31 @@
 
 *Tout est écrit à la **première personne** (« je », protagoniste masculin). Chaque chapitre est une **scène de vie**, pas un menu : on raconte ce qui arrive, pas ce que « le joueur choisit ». Quand une scène de référence offrait des options (dans `22` et `24`), choisis **la version la plus plausible** pour le personnage, ou écris plusieurs lectures dans des chapitres différents. Le jeu n'a ni QCM ni dialogue à options.*
 
-## Prologue « Le Vide » (16-17 ans, sans tâche criminelle)
+## Les 28 chapitres
 
-1. **Le Quotidien** : le matin, la mère, le bus, le quartier, un match de l'OM sur un écran. (Début déjà écrit dans `27-le-livre.md`.)
-2. **Les Visages** : la mère (Dolorès), le grand frère (Walid), la prof (Claire Aubanel), l'entraîneur (Rachid Belaïd), la voisine (Madame Zohra), le Vieux Lucien. Deux demandes contradictoires.
-3. **La Promesse** : une promesse à quelqu'un, et quelqu'un d'autre demande l'inverse. Aucune bonne réponse.
-4. **Le Bruit** : une rumeur sur un voisin, trois versions, aucune vraie en entier.
-5. **Les Absents** : un adulte ne rentre pas. La famille attend, chacun interprète.
-6. **Le Premier Choix** : trois problèmes le même jour (la mère épuisée, un dossier proposé par la prof, le Vieux Lucien malade qui demande à le voir), un seul traité ; puis la mort du Vieux Lucien. (Raconté comme un choix fait, sans menu.)
+**Le détail révisé de chaque chapitre (âge, saison, lieu, ce qui arrive, ce qu'on apprend, ce qu'on perd) est dans `SCENARIO-REVISE.md` §8.** Écris à partir de là. Rappel des titres :
 
-## Chapitres 7 et 8 (à écrire, entre le prologue et « Le Dernier Royaume »)
+**Prologue « Le Vide »** (17 ans, une année scolaire, aucune tâche criminelle)
+1. Le Quotidien · 2. Les Visages · 3. La Promesse · 4. Le Bruit · 5. Les Absents (Serge Lanza ne rentre pas) · 6. Le Premier Choix (il choisit sa mère ; Lucien meurt). Début du ch. 1 déjà écrit dans `27-le-livre.md`.
 
-Pas encore rédigés. Ils doivent amener le protagoniste, à partir de 18 ans, jusqu'à la rencontre avec les créanciers, à partir des arbitrages de `DOSSIER-NARRATIF-INTEGRAL.md` (§6 à §8, QCM 25 à 47) : la dette et l'héritage de Lucien, le carnet de comptes, l'associé disparu, la parenté cachée et le père biologique (encore partiels), le représentant unique des créanciers, le refus de payer. Une proposition existe : `COMPLEMENTS-CONTINUITE-CH7-8.md` §8 (ch. 7 « Les comptes qui restent », ch. 8 « Le représentant »). Elle n'est pas encore validée : la faire confirmer par l'utilisateur avant d'écrire.
+**Avant la campagne** (18 ans)
+7. Les comptes qui restent · 8. Le représentant (le Notaire ; il refuse de payer ; il dit oui à Roger Mazet)
 
-## « Le Dernier Royaume » (chapitres 9 à 28, trajectoire approuvée)
+**Acte II · Les rois du béton** (19-25 ans)
+9. L'homme qui connaissait Lucien · 10. Les deux Marseille · 11. Le premier royaume · 12. Les alliances · 13. Les quatre hommes · 14. Le dernier témoin · 15. Le sang sur les façades · 16. Le père biologique · 17. Le prix de la vérité · 18. La chambre 214
 
-Résumés complets : `DOSSIER-NARRATIF-INTEGRAL.md` §15. À réécrire en roman, à la première personne, sans changer les événements.
+**Partie IV · Le trône de Marseille** (26-34 ans)
+19. Les absents laissent des places · 20. La grande réunion · 21. Les derniers adversaires · 22. Le dernier face-à-face · 23. Le dernier héritage
 
-**Acte II · Les rois du béton**
-9. **L'homme qui connaissait Lucien** : un inconnu appelle, rendez-vous sous la pluie, photos du père biologique avec quatre hommes.
-10. **Les deux Marseille** : deux organisations, un responsable lié aux deux camps disparaît, représailles ; il refuse de choisir.
-11. **Le premier royaume** : loyautés, intérêts, une trahison, une rumeur, une attaque ; il perd un ami ; les obsèques.
-12. **Les alliances** : on le consulte ; il refuse les deux camps ; les dettes ont financé des intérêts territoriaux.
-13. **Les quatre hommes** : quatre motivations, un seul but ; Lucien trompé, mais pas innocent.
-14. **Le dernier témoin** : il a peur, accepte, meurt avant d'avoir tout dit ; un document refait surface.
-15. **Le sang sur les façades** : la guerre culmine, descentes de police ; un homme qu'il voyait comme un frère passe chez l'adversaire.
-16. **Le père biologique** : les archives, la lettre de Lucien.
-17. **Le prix de la vérité** : la justice rouvre les anciennes affaires ; il est entendu ; son avocat le prévient.
-18. **La chambre 214** : l'ami d'enfance se réveille du coma (identité à confirmer).
+**Partie V · Le patron de Marseille** (35-37 ans)
+24. Une seule ville · 25. Le dernier royaume
 
-**Partie IV · Le trône de Marseille**
-19. **Les absents laissent des places**
-20. **La grande réunion**
-21. **Les derniers adversaires**
-22. **Les quatre manipulateurs, le dernier face-à-face**
-23. **Le dernier héritage** : la lettre du père à un enfant qui n'avait pas encore grandi.
-
-**Partie V · Le patron de Marseille**
-24. **Une seule ville**
-25. **Le dernier royaume**
-
-**Épilogue · Marseille n'oublie pas**
-26. **La dernière visite** : le cimetière, l'ami d'enfance, puis Lucien.
-27. **Le successeur**
-28. **Chouf** : Marseille la nuit, un nouveau message. Phrase finale et phrase emblématique : voir `02-canon.md`.
-
-**À raccorder en écrivant :** les âges (grille ci-dessous), l'Armateur, le Velours, le Notaire et Sab (absents des résumés 9-28 mais à garder), et les personnages de `03-distribution.md`, qui peuvent porter les rôles encore anonymes (l'ami tué au ch. 11, le traître du ch. 15, l'avocat du ch. 17) **seulement si l'utilisateur le valide**.
+**Épilogue · Marseille n'oublie pas** (37-38 ans)
+26. La dernière visite · 27. Le successeur · 28. Chouf (avec « Ce qu'ils sont devenus »)
 
 ## Matière pour les parties I à IV (scènes de référence `E`)
 
-*Les scènes ci-dessous sont de la matière : elles se placent par âge entre les chapitres, peuvent être déplacées ou adaptées, mais ne remplacent pas la trajectoire du « Dernier Royaume ».*
+*Les scènes ci-dessous sont de la matière. **Leurs âges d'origine sont remplacés par la table de `SCENARIO-REVISE.md` §9** (par exemple E35, les obsèques de la mère, passe à 36 ans au ch. 24 ; E40 est supprimée ; E28-E39 deviennent des lignes de « Ce qu'ils sont devenus »).*
 
 Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24` : compléments). La première ligne en italique donne âge, lieu et personnages.
 
@@ -79,7 +54,7 @@ Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24`
 - **E16 · Ils vont publier** — *30 ans · Cours Julien (6e) · Hugo Tavernier (n° 8 de `21`), La Pigiste (`10`)*
 - **E17 · Loïc** — *31 ans · Saint-Barnabé (12e) · Loïc Marchetti (n° 5), Bastien Roux (n° 9)*
 - **E18 · Le Cadet propose** — *32 ans · Mazargues (9e) · Bastien Roux (n° 9)*
-- **E19 · La mère malade** — *33 ans · Saint-Just (13e) · Dolorès (n° 13), Soraya (n° 1 de `21`)*
+- **E19 · La mère malade** — *33 ans, la rechute (ch. 21) · Saint-Just (13e) · Dolorès (n° 13), Soraya (n° 1 de `21`)*
 - **E20 · Les chiffres de Prisca** — *33 ans · Évêché · Prisca Ndoye (n° 19), Hugo Tavernier (n° 8 de `21`)*
 - **E21 · Le créancier** — *34 ans · Joliette (2e) · Sab (`10`), Madeleine Pagès (n° 14)*
 - **E22 · Convocation à l'école** — *35 ans · Saint-Pierre (5e) · une institutrice (hors champ), Hélène Caron (n° 3 de `21`)*
@@ -98,12 +73,12 @@ Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24`
 - **E32 · L'audience tardive** — *45 ans · Palais de justice (1er) · Marianne Léotard (n° 17 de `21`), Salomé Benhamou*
 - **E33 · Le Syndic vend** — *46 ans · 6e et 4e · Gérard Faure (n° 21), Odile Ravel (n° 19 de `21`)*
 - **E34 · Le livre de Hugo** — *47 ans · Cours Julien (6e) · Hugo Tavernier (n° 8 de `21`)*
-- **E35 · Les obsèques de la mère** — *48 ans · Belle de Mai (3e) · Dolorès (n° 13), Père Anselme (n° 24)*
+- **E35 · Les obsèques de la mère** — *36 ans (ch. 24 ; anciennement 48) · Belle de Mai (3e) · Dolorès (n° 13), Père Anselme (n° 24)*
 - **E36 · Brigitte témoigne** — *50 ans · Joliette (2e) · Brigitte Alessi (n° 22), Marcel Gianni (n° 2 de `21`)*
 - **E37 · La retraite de Rachid** — *52 ans · Saint-Mauront (3e) · Rachid Belaïd (n° 17), Dédé (n° 4 de `21`)*
 - **E38 · Le dernier balcon** — *53 ans · Saint-Mauront (3e) · Madame Zohra (n° 15)*
 - **E39 · Je te remplace** — *55 ans · Mazargues (9e) · Bastien Roux (n° 9), Loïc (n° 5)*
-- **E40 · Le dernier repas** — *58 ans · Endoume (7e) · Lina Bouzid ou Yann Delrieu (n° 14, 15 de `21`), Toine Ricard (n° 16)*
+- ~~**E40 · Le dernier repas**~~ (supprimée : Toine meurt à 37 ans) — *58 ans · Endoume (7e) · Lina Bouzid ou Yann Delrieu (n° 14, 15 de `21`), Toine Ricard (n° 16)*
 
 ### Compléments (`24`), jeune adulte (18 à 28 ans)
 
@@ -132,6 +107,6 @@ Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24`
 `25-evenements-inspires-du-reel.md` : 30 événements (R01 à R30) à glisser comme toile de fond entre les chapitres (mistral, canicule, grèves, soir de match, chantier, tempête…). Jamais d'affaire ni de personne réelle.
 
 
-## Années longues et épilogue
+## Épilogue
 
-L'épilogue du livre est celui du « Dernier Royaume » (chapitres 26 à 28). Les jalons par âge de `18` §4.3 servent à placer les scènes tardives ; l'idée « Ce qu'ils sont devenus » (un paragraphe par visage : arrêté, parti, mort, devenu père, chef, témoin) peut nourrir le chapitre 28 si l'utilisateur le souhaite. Les pertes sont écrites, jamais mises en scène.
+Le livre s'arrête à 38 ans. L'épilogue est celui des chapitres 26 à 28 ; le ch. 28 se termine par « Ce qu'ils sont devenus », un paragraphe par visage (arrêté, parti, mort, devenu père, témoin). Les pertes sont écrites, jamais mises en scène.

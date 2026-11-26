@@ -1,12 +1,12 @@
 # Le livre de CHOUF : dossier pour l'auteur (ChatGPT ou autre)
 
 *À lire en premier. Tout ce qu'il faut savoir pour écrire le livre du jeu sans qu'on ait à tout répéter.*
-*Mis à jour le 26 novembre (consolidation) : la référence est désormais `DOSSIER-NARRATIF-INTEGRAL.md`.*
+*Mis à jour le 26 novembre (soir), après la relecture par trois scénaristes : **la référence est `SCENARIO-REVISE.md`**.*
 
 ## Ce qu'on te demande
-Écrire **le livre du jeu CHOUF** : un polar noir marseillais, chapitre par chapitre, raconté **à la première personne par un jeune homme de la Belle de Mai**, de 16-17 ans (prologue) jusqu'à l'âge adulte. Le livre est le **scénario de référence** du jeu : il ne dépend d'aucune mécanique et ne la décrit pas.
+Écrire **le livre du jeu CHOUF** : un polar noir marseillais, chapitre par chapitre, raconté **à la première personne par un jeune homme de la Belle de Mai**, de 17 ans (prologue) à 38 ans. Le livre est le **scénario de référence** du jeu : il ne dépend d'aucune mécanique et ne la décrit pas.
 
-La trajectoire est fixée : un garçon qui veut comprendre ce que le Vieux Lucien lui a laissé (une dette, un réseau, des promesses, un héritage volé à son père biologique) est happé par les réseaux et les rapports de force de Marseille. Il cherche d'abord à protéger les siens ; il finit par devenir la figure dominante de la ville. **Fin retenue : « Le Dernier Royaume »** : il a le royaume, pas la paix.
+La trajectoire est fixée : un garçon qui veut comprendre ce que le Vieux Lucien lui a laissé (une dette, un réseau, des promesses, un héritage volé à son père biologique) est happé par les réseaux et les rapports de force de Marseille. Il cherche d'abord à protéger les siens ; il finit par prendre la place de celui qui tenait toutes les dettes de la ville. **Fin retenue : « Le Dernier Royaume »** : il a le royaume, pas la paix.
 
 Question centrale : **« Jusqu'où peut-on aller pour protéger les siens ? »**
 
@@ -14,13 +14,14 @@ Question centrale : **« Jusqu'où peut-on aller pour protéger les siens ? »**
 CHOUF est un **jeu de gestion de territoire** noir, 18+, sur la criminalité à Marseille. Le joueur tient un réseau (arrondissements, quartiers, « charbons » avec guetteurs, vendeur, gérant, tête) pendant une vie. **Il n'y a ni QCM ni dialogue à options dans le jeu** : le livre raconte l'histoire, le jeu fait de la gestion. Lieux réels ; **personnes, bandes, affaires, médias 100 % inventés**. On montre les **conséquences**, jamais le mode d'emploi.
 
 ## Ordre de priorité des sources (en cas de contradiction)
-1. **Arbitrages d'auteur (QCM)** consignés dans `DOSSIER-NARRATIF-INTEGRAL.md` §18. Ils ne se réécrivent pas.
-2. **La continuation approuvée « Le Dernier Royaume »** (§15 et §20 du même fichier).
-3. Les fichiers plus anciens (`01` à `04`, dossier `design/`) pour tout ce que la consolidation ne contredit pas (personnages, lieux, scènes, règles de représentation).
+1. **`01-regles-et-ton.md`** : les règles de contenu ne bougent jamais.
+2. **`SCENARIO-REVISE.md`** : trajectoire, âges, noms, chapitres 1 à 28, après relecture. Il tranche toutes les contradictions.
+3. **Arbitrages d'auteur (QCM)** consignés dans `DOSSIER-NARRATIF-INTEGRAL.md` §18 (le scénario révisé les respecte ; ses rares écarts sont listés en §10).
+4. Les fichiers plus anciens (`DOSSIER-NARRATIF-INTEGRAL.md`, `COMPLEMENTS-CONTINUITE-CH7-8.md`, dossier `design/`) pour tout ce que le scénario révisé ne contredit pas.
 
 Exemple : les anciens fichiers parlaient d'un « tu » sans genre ; le QCM 8 a fixé **« je », masculin**. C'est le « je » qui s'applique.
 
-**Ne jamais inventer** une réponse de QCM manquante (QCM 2-5, 10-22, 29, 37-38, 43-44) ni le prénom du protagoniste. Si tu as besoin d'un de ces éléments, demande.
+**Ne jamais inventer** le prénom du protagoniste ni une réponse de QCM manquante. Si tu as besoin d'un de ces éléments, demande.
 
 ## Comment travailler (le protocole)
 1. Écris **un chapitre à la fois**, 1 200 à 1 800 mots, **en français**, **à la première personne (« je »)**, dans la peau du protagoniste, sans jamais changer de point de vue. Temps modulé selon les événements ; souvenirs déclenchés par un détail. Ton noir sec, phrases courtes, détails concrets de Marseille (lumière, mistral, bruits, odeurs, bus, marchés).
@@ -32,19 +33,21 @@ Exemple : les anciens fichiers parlaient d'un « tu » sans genre ; le QCM 8 a f
 ## Les fichiers de ce dossier
 | Fichier | Contenu |
 |---|---|
-| `DOSSIER-NARRATIF-INTEGRAL.md` | **La référence** (consolidation du 26 novembre) : identité du récit, protagoniste, famille, héritage et père biologique, quatre manipulateurs, associé disparu et créanciers, organisations rivales, l'Armateur, le témoin, registre des QCM, suite « Le Dernier Royaume » (chapitres 9 à 28), fin retenue, points à réconcilier. |
-| `COMPLEMENTS-CONTINUITE-CH7-8.md` | **Compléments du 26 novembre (après-midi)** : repères d'âge confirmés, Dolorès malade vers 28 ans, rôles des manipulateurs, Lucien à double face, **propositions de chapitres 7 et 8** (à valider, pas encore canon) et liste des arbitrages à fermer. Les noms de bandes réelles qui y sont cités sont des références d'ambiance : **jamais** utilisés dans le livre. |
+| `SCENARIO-REVISE.md` | **La référence.** Le scénario corrigé après la relecture de trois scénaristes : grandes décisions, calendrier caché, héritage et procédure, les quatre manipulateurs, le système de la dette, les deux organisations, **les 28 chapitres révisés**, la place des scènes E, les écarts assumés. |
+| `relectures/` | Les trois relectures complètes (terrain et justice, familles et quartiers, structure) et le brief. |
+| `DOSSIER-NARRATIF-INTEGRAL.md` | Consolidation du 26 novembre (matin) : identité du récit, protagoniste, famille, héritage et père biologique, quatre manipulateurs, associé disparu et créanciers, organisations rivales, l'Armateur, le témoin, registre des QCM, suite « Le Dernier Royaume » (chapitres 9 à 28), fin retenue, points à réconcilier. |
+| `COMPLEMENTS-CONTINUITE-CH7-8.md` | **Compléments du 26 novembre (après-midi)** : repères d'âge confirmés, Dolorès malade vers 28 ans, rôles des manipulateurs, Lucien à double face, propositions de chapitres 7 et 8 (**remplacées** par `SCENARIO-REVISE.md`) et liste des arbitrages à fermer. Les noms réels qui y figuraient ont été retirés. |
 | `01-regles-et-ton.md` | **Règles non négociables**, voix (« je » masculin), ton, exemples de ce qu'on fait et ne fait pas. |
-| `02-canon.md` | Le monde et l'histoire en résumé : le fil, le protagoniste, l'héritage, les manipulateurs, la dette, le terrain, la structure, la fin, les questions ouvertes. |
+| `02-canon.md` | Le canon en résumé, aligné sur le scénario révisé. |
 | `03-distribution.md` | Les 44 personnages (nom, âge, quartier, rôle, caractère, arc). |
-| `04-plan-des-chapitres.md` | Plan : prologue en 6 chapitres, chapitres 7-8 à écrire, puis « Le Dernier Royaume » (9 à 28), et la matière des scènes de référence. |
-| `DOSSIER-COMPLET.md` | **Les fichiers `00` à `04` et `27-le-livre.md` réunis en un seul**, à coller ou à joindre d'un coup si tu ne peux pas ouvrir le dépôt. Joins-le **avec** `DOSSIER-NARRATIF-INTEGRAL.md`. |
+| `04-plan-des-chapitres.md` | Les titres des 28 chapitres, la matière des scènes de référence et les événements de ville. |
+| `DOSSIER-COMPLET.md` | **Les fichiers `00` à `04` et `27-le-livre.md` réunis en un seul**, à coller ou à joindre d'un coup si tu ne peux pas ouvrir le dépôt. Joins-le **avec** `SCENARIO-REVISE.md`. |
 
 ## Pour aller plus loin (dépôt `bagelstory/MASSILIA`, branche `j1`, dossier `design/`)
 `27-le-livre.md` (début du livre déjà écrit), `18` et `21` (fiches complètes des personnages), `22` et `24` (scènes de référence), `25` (événements de ville), `26` (lieux et institutions connus), `20` (conséquences : justice, santé, famille, réputation, dettes), `17` (écriture de Marseille, lexique), `11` (le ton noir et le fil de la dette), `14` (le prologue). Ces fichiers sont antérieurs au QCM 8 : quand ils disent « tu », transpose en « je ».
 
 ## Premier message à envoyer à ChatGPT (à copier-coller)
-> Tu es l'auteur du livre de CHOUF, un polar noir marseillais tiré d'un jeu de gestion. Je te joins deux fichiers : `DOSSIER-NARRATIF-INTEGRAL.md` (la référence) et `DOSSIER-COMPLET.md` (règles, canon, personnages, plan, début du livre). Commence par `00-COMMENCE-ICI.md`, puis lis tout. Résume-moi en 10 lignes ce que tu as compris (le fil, la fin retenue, le ton, la voix, les règles, le protocole). Puis écris la suite du **chapitre 1 du prologue** à la **première personne, protagoniste masculin** (le début est dans `27-le-livre.md`), puis arrête-toi et attends ma validation. Respecte strictement `01-regles-et-ton.md`, et n'invente ni le prénom du protagoniste ni les réponses de QCM manquantes.
+> Tu es l'auteur du livre de CHOUF, un polar noir marseillais tiré d'un jeu de gestion. Je te joins deux fichiers : `SCENARIO-REVISE.md` (la référence, chapitre par chapitre) et `DOSSIER-COMPLET.md` (règles, canon, personnages, plan, début du livre). Commence par `00-COMMENCE-ICI.md`, puis lis tout. Résume-moi en 10 lignes ce que tu as compris (le fil, la fin retenue, le ton, la voix, les règles, le protocole). Puis écris la suite du **chapitre 1 du prologue** à la **première personne, protagoniste masculin** (le début est dans `27-le-livre.md`), puis arrête-toi et attends ma validation. Respecte strictement `01-regles-et-ton.md`, et n'invente ni le prénom du protagoniste ni les réponses de QCM manquantes.
 
 
 ---
@@ -54,13 +57,17 @@ Exemple : les anciens fichiers parlaient d'un « tu » sans genre ; le QCM 8 a f
 ## Règles de contenu
 1. **Aucun mode d'emploi.** Jamais de procédé réel : ni trafic, ni blanchiment, ni recrutement, ni armes, ni manière d'échapper à la police. On écrit ce que ça **coûte**, pas **comment on fait**.
 2. **Pas de gore.** On montre la trace (une chaise vide, un portrait peint sur un mur, un sac de linge au parloir), jamais le corps.
-3. **Mineurs** : jamais acteurs d'une scène criminelle, jamais recrutés, jamais un « gain ». Le prologue (16-17 ans) ne contient **aucune tâche criminelle** ; les adultes qui cherchent à utiliser un adolescent sont montrés **comme des adultes qui abusent de lui**. Pas d'âge précis d'adolescent dans les scènes sensibles.
+3. **Mineurs** : jamais acteurs d'une scène criminelle, jamais recrutés, jamais un « gain ». Le prologue (17 ans) ne contient **aucune tâche criminelle** ; les adultes qui cherchent à utiliser un adolescent sont montrés **comme des adultes qui abusent de lui**. Pas d'âge précis d'adolescent dans les scènes sensibles.
 4. **Aucune glorification.** Plus on monte, plus on voit ce que ça coûte. Un mort n'est jamais un score. Aucun gain, rang ou revenu n'est lié à un acte criminel précis dans le récit.
 5. **Tout est inventé, sauf les lieux.** Pas de personne réelle, pas de victime réelle, pas de bande réelle, pas de nom d'affaire, pas de date d'affaire, pas d'élu ni de journaliste réel, pas de label ni d'artiste réel. **Exception décidée : l'OM**, club réel, peut être cité comme simple décor (un match à l'écran, un mur peint), **jamais lié à un acte ni à un personnage**. **Rue d'Aubagne : hors du livre.** Aucune cité nommée comme repaire.
 6. **Institutions et lieux publics réels OK** comme décor (mairie, port, RTM, Vélodrome, Calanques, Baumettes, hôpitaux publics…), **sans accusation** : les abus sont inventés et attribués à des personnages fictifs.
 7. **Années jamais datées** : « Année 1 », « Année 7 », un âge, une saison. Jamais « en 2012 ».
 8. Dans l'univers, le téléphone s'appelle **« le Fil »** (jamais de nom d'appli).
 9. **Pas de QCM dans le livre** : on raconte ce qui arrive. Si une scène de référence offre trois options, choisis la plus plausible pour le personnage et écris-la comme un fait.
+10. **Vocabulaire** : on parle de « secteur », de « côté », jamais de « chef d'arrondissement » (mot du jeu). Les organisations ont des noms donnés par la presse et les enquêteurs.
+11. **Les très jeunes** exposés par la réalité actuelle n'existent qu'à travers le regard d'adultes (un éducateur, une prof, une juge, une mère) : jamais à l'écran.
+12. **La ville reste à l'écran** : chaque chapitre des parties IV et V garde au moins une scène de quartier.
+13. **Calendrier caché** : l'auteur sait à quelle époque se passe chaque chapitre (`SCENARIO-REVISE.md` §2), le lecteur ne voit jamais une année.
 
 ## Voix
 - **Première personne, protagoniste masculin** (QCM 8, remplace l'ancienne règle du « tu » sans genre). Immersion totale dans son point de vue, **aucun changement de point de vue**. Temps modulé selon les événements ; les souvenirs surgissent à partir d'un détail. Le lecteur peut parfois douter de sa perception.
@@ -84,98 +91,89 @@ Tout nom de lieu, d'institution ou de fait réel que tu utilises (section « À 
 
 # Le canon : le monde et l'histoire
 
-*Résumé. Le détail complet, les QCM et les points à réconcilier sont dans `DOSSIER-NARRATIF-INTEGRAL.md`, qui fait foi.*
+*Résumé. **`SCENARIO-REVISE.md` fait foi** (trajectoire, âges, noms, chapitres). Les arbitrages QCM et l'historique sont dans `DOSSIER-NARRATIF-INTEGRAL.md`.*
 
 ## Le fil de l'histoire
-Une seule histoire : **ce que la dette et l'héritage d'un vieil homme font à une famille, à un quartier et à une ville.** Le Vieux Lucien meurt. Le protagoniste hérite de ce qu'il portait : un réseau, des promesses, une dette, et un secret de famille. En cherchant la vérité pour protéger les siens, il est happé par les réseaux de Marseille, jusqu'à en devenir la figure dominante. Il gagne le royaume et perd la paix.
+Une seule histoire : **ce que la dette et l'héritage d'un vieil homme font à une famille, à un quartier et à une ville.** Le Vieux Lucien meurt. Le héros hérite de ce qu'il portait : un carnet, une dette qu'on lui impose, et un secret de famille. En cherchant la vérité pour protéger les siens, il est happé par les réseaux de Marseille, jusqu'à prendre la place de celui qui tenait toutes les dettes. Il gagne le royaume et perd la paix.
 
-Question centrale : **« Jusqu'où peut-on aller pour protéger les siens ? »** La protection devient pouvoir, le pouvoir devient obsession, l'ascension l'éloigne de celui qu'il était.
+Question centrale : **« Jusqu'où peut-on aller pour protéger les siens ? »**
 
-## Le protagoniste
-- **Jeune homme, narrateur à la première personne** (QCM 8). Prénom **non fixé** : ne pas l'inventer.
-- Grandit **à la Belle de Mai (3e)**, Saint-Mauront voisin. Veut quitter le quartier pour réussir ; garde de Marseille de bons et de mauvais souvenirs ; son regard sur la ville change avec son parcours (QCM 7).
+## Le héros
+- **Jeune homme, narrateur à la première personne** (QCM 8). Prénom **non fixé**.
+- Belle de Mai (3e), Saint-Mauront voisin. **17 ans pendant tout le prologue**, 18 ans au ch. 7, **38 ans à la fin**.
 - Apparence (QCM 9) : mince, nerveux, taille moyenne, teint mat, cheveux noirs mi-longs, mâchoire marquée, regard fatigué, sourire reconnaissable, survêtements et baskets.
-- Il ne commence jamais en chef : sa montée est lente, fragile et coûteuse.
+- **Il entre dans les réseaux à 18 ans révolus, à la fin du ch. 8.** Montée lente, fragile, coûteuse.
 
-**Sa famille et son monde proches (prologue) :**
-- **Dolorès Marquès**, 44 ans, la mère. Deux emplois, part avant six heures. Sait plus qu'elle ne dit. *« Je t'en demande pas beaucoup. Juste de rentrer. »* Le patrimoine volé vient **de sa famille** (QCM 25).
-- **Walid**, 24 ans, le grand frère. Il aime son frère et l'utilise sans le dire. Il finira aux Baumettes (parloir).
-- **Claire Aubanel**, 42 ans, la professeure principale. Elle sait, ne dit pas tout.
-- **Rachid Belaïd**, 52 ans, l'entraîneur du club de quartier.
-- **Madame Zohra**, 67 ans, la voisine au balcon. Elle voit tout.
-- **Toine Ricard**, l'ami d'enfance, qui prend un autre chemin avant lui.
-- **Le Vieux Lucien**, l'homme que tout le monde salue. Ni héros ni innocent : il a protégé le protagoniste et des preuves, mais accepté des compromis et pris une décision injuste. Sa veuve : **Madeleine Pagès**, 66 ans, Joliette, qui veut la vérité sur la dette de son mari.
+**Son monde proche :**
+- **Dolorès Marquès**, 44 ans au prologue, la mère. Ménages de bureaux à la Joliette, part avant six heures. *« Je t'en demande pas beaucoup. Juste de rentrer. »* Insuffisance rénale : diagnostic à 28 ans du héros, dialyse à 30, rechute à 33, **mort à 36 ans du héros, pendant sa détention provisoire**.
+- **Walid**, sept ans de plus, le grand frère. Courte peine au ch. 7, revient au ch. 8, détention aux Baumettes à partir du ch. 10 (six ans), sort changé au ch. 19, tient le cordon aux obsèques de leur mère.
+- **Toine Ricard**, l'ami d'enfance qui était parti. Touché à cause du héros (ch. 15, 25 ans), coma, réveil avec séquelles (ch. 18), **meurt douze ans plus tard** de ses séquelles (ch. 25).
+- **Ilyès Camara**, ami d'enfance, petit frère de **Nabil « Jumelles »** : tué au ch. 11, corps rapatrié. Nabil réclame vengeance, puis passe dans l'autre camp au ch. 15.
+- **Claire Aubanel**, **Rachid Belaïd**, **Madame Zohra** : les adultes du quartier, témoins jusqu'au bout.
+- **Le Vieux Lucien** : façade respectable, passé dangereux. A protégé l'enfant et des preuves, a accepté des compromis. Deux adresses : un atelier à la Belle de Mai, l'appartement de la Joliette. Sa veuve **Madeleine Pagès** est son héritière légale ; d'abord hostile, elle devient une alliée silencieuse.
+- **Lina Bouzid**, orthophoniste : rencontrée au chevet de Toine, elle le quitte à la mort de Toine.
 
-## L'héritage et le père biologique
-- Le protagoniste est le **fils biologique d'un homme qui était l'héritier légitime** d'un patrimoine familial (logements et commerces). Une **parenté ancienne et cachée** relie les familles (QCM 25-26).
-- Une **héritière initiale**, aujourd'hui morte, issue d'une branche commune et **élevée comme la sœur du père biologique**, voulait lui rendre l'héritage (QCM 27).
-- La transmission a été **bloquée après l'accident** du père. Lucien a protégé la famille, les enfants, des preuves et des droits, au prix de sa réputation, de ses relations et de sa liberté (QCM 28). Il a compris trop tard et n'a pas sauvé le père.
-- Les biens ont été répartis ; **un bien est encore occupé**. Le protagoniste veut récupérer ce qui revient à sa famille. Il en récupère une partie à la fin, jamais le temps perdu.
+## L'héritage
+- Le patriarche **Ramón Marquès** (la famille de Dolorès) a bâti des murs de commerces et des logements. Son fils caché est le grand-père de **Vincent Rouvier**, le **père biologique** du héros : c'est la parenté cachée.
+- **Josiane**, élevée comme la sœur de Vincent, détenait les biens et voulait les lui rendre. Elle est morte avant. Vincent est mort dans un « accident » organisé par des exécutants.
+- Le héros doit **faire établir sa filiation avant 28 ans**, sans analyse génétique sur un mort. Filiation jugée à 29 ans ; arrêt de la cour d'Aix à 34 ans. Une partie est récupérée, une partie perdue (revendue de bonne foi), une partie gelée. **Au pénal, la mort de Vincent est prescrite.**
+- Le bien encore occupé : **Mme Ferrand, 84 ans**, vieux bail. Il ne l'expulse pas.
 
 ## Les quatre manipulateurs
-Organisés pour empêcher la transmission légitime et garder leur enrichissement (QCM 23, 30). Leur alliance s'est brisée après l'accident, sur le partage des biens. Tous restent vivants et influents longtemps.
-1. **L'instigateur** : ami d'enfance de Lucien, membre de la famille proche de l'héritier ; estime que le patrimoine lui était dû (QCM 23, 39). À Marseille.
-2. **Le deuxième** : ancien proche de Lucien, a fourni les moyens financiers ou matériels ; a touché une **avance sur les bénéfices du détournement**, repérée sur un ancien relevé bancaire de Lucien ; nie (QCM 40). Ambitieux, vise le contrôle territorial (QCM 41).
-3. **Le troisième** : arrangements financiers et contreparties personnelles.
-4. **Le quatrième** : a participé à la manipulation et détient des informations essentielles sur le déroulement du piège.
+1. **Henri Castellan**, notable de quartier, ami d'enfance de Lucien, oncle par alliance de Josiane : **l'instigateur**. Piégé au ch. 16, meurt avant son procès.
+2. **Jean-Claude Mercadal**, démolition puis promotion : **moyens et avance sur le détournement**, ambition territoriale, et **l'un des financeurs de la dette**. Face-à-face au ch. 22.
+3. **Jean-Claude Arnaud, « le Ruban »**, fonctionnaire au logement devenu élu de secteur (fictif) : les signatures. Tombe par la presse, puis mis en examen.
+4. **Roland Esposito**, garagiste-dépanneur qui a récupéré le véhicule : **le témoin abandonné**. Meurt au ch. 14 en laissant un document à l'aumônier Hadj Ismaël.
 
-**Le témoin abandonné** (QCM 30-31) : l'un des manipulateurs, lâché par les trois autres après une erreur. Il a peur d'être réduit au silence, connaît la vérité sur l'accident et détient des éléments sur Lucien. Le protagoniste le retrouve par son entourage. Il ment, se protège, puis parle ; il **meurt avant d'avoir tout dit**, en laissant un document qui sert à piéger le premier manipulateur et à obtenir le nom du deuxième. Sa mort ne l'innocente pas. (Lequel des quatre il est : non fixé.)
-
-## La dette, le carnet et les créanciers
-- **L'Armateur**, dit **le Consul**, 58 ans. Personne ne l'a vu. Il vit loin, finance des associations, possède des immeubles, ne parle que par l'avocat **le Velours** et par **le Notaire**. Il a financé les deux camps depuis le début. *« Je ne vends rien. Je loue le temps des autres. »* **Ne pas le confondre avec les quatre manipulateurs.**
-- **La dette de Lucien** lui est due. Elle **grossit** à mesure que le protagoniste tient plus de ville : pour payer, il faut tenir plus, donc plus de pression, donc plus de guerre.
-- **Sab**, 34 ans, Joliette : tient les chiffres. *« Les chiffres mentent pas. C'est nous qui leur demandons. »*
-- **Le carnet de comptes** de Lucien : noms, montants, dates, un **intermédiaire récurrent**. Un **associé de Lucien a disparu** ; il dirigeait plusieurs activités.
-- **Les créanciers** (QCM 46-47) : un seul représentant, menaçant, parle pour tous les financeurs ; exige le remboursement immédiat d'une partie des avances, argent englouti dans des activités sans bénéfices. Le protagoniste **refuse de payer avant de savoir qui a profité de l'argent**. Le représentant avertit son entourage ; une nouvelle disparition survient, liée à une ancienne opération de Lucien.
+## La dette : un seul système
+- **L'Armateur, dit le Consul** : le capital, loin, jamais vu. *« Je ne vends rien. Je loue le temps des autres. »* Une gerbe « A. » aux obsèques, sa voix une fois au Fil (ch. 20), sa chute à l'étranger (ch. 25).
+- **Le Notaire** (un surnom, pas un notaire) : **le représentant unique des créanciers** (ch. 8). Au ch. 25 : « Maintenant, c'est vous qu'on rembourse. »
+- **Le Velours** : l'ancien avocat de Lucien, **le « V. » du carnet** (l'intermédiaire récurrent), lié à des biens détournés : le pont entre la dette et l'héritage. Refusé au ch. 17, il passe au service du héros au ch. 25.
+- **Sab** : comptable, lit le carnet (ch. 7), rejoint le héros (ch. 12), prouve que le même argent a financé les deux camps (ch. 20), prend la peine et se tait (ch. 24).
+- **Serge Lanza**, l'associé de Lucien, gérait les avances. Il disparaît au ch. 5 du prologue.
+- **Roger Mazet**, docker retraité, ancien compagnon de Lucien : fait la proposition du ch. 8.
+- **Le piège** : pour payer, il faut tenir plus ; tenir plus, c'est plus de pression, donc plus de guerre.
 
 ## Le terrain
-**Arrondissement** (un chef, le plus puissant de la zone) > **quartier** (plusieurs têtes) > **charbon** (point de vente : guetteurs, vendeur, gérant, tête). Dans le livre, ce sont des **rôles humains** : on ne décrit pas leurs méthodes. Figures : **Rosalie Vidal** (cheffe, L'Estaque), **Tigran Hovsepian** (chef rival), **Bastien Roux « le Cadet »** (tête rivale montante), **Loïc Marchetti** et **Aïssatou Kanté** (têtes).
+- **La Compagnie** (ancienne : littoral nord, port, centre-nord, relais à Saint-Julien) : Rosalie Vidal, **Tigran Hovsepian** (le chef qui convoque le héros au ch. 10).
+- **Tramontane** (nouvelle, venue du nord-est, décideurs loin) : **Vespa**, puis **Bastien Roux « le Cadet »**.
+- **Kader « Tampon »**, lié aux deux camps : sa disparition au ch. 10 déclenche la guerre.
+- Dans le livre, des **rôles humains** (guetteurs, vendeur, gérant, tête), jamais des méthodes. On dit « secteur », pas « arrondissement ».
+- **La réponse de l'État** : descentes, comparutions, détention provisoire, garde à vue de criminalité organisée, contrôle judiciaire, enquête pour non-justification de ressources (Prisca Ndoye), transferts loin de Marseille, parquet national.
 
-**Deux organisations fictives rivales** (QCM 48-50, noms à définir) : l'une ancienne et installée, l'autre plus agressive. La disparition contestée d'un responsable local lié aux deux camps déclenche la guerre ; un ancien point de vente est affaibli ; un premier mort local. Le protagoniste **reste indépendant**, rassemble les fidèles restants et fonde son premier noyau autour de l'ancien point. Un chef charismatique le convoque dans un lieu lié à l'histoire de son organisation ; il négocie d'égal à égal. Un proche civil réclame vengeance : il l'encadre. La famille est tenue à l'écart.
-
-## La structure du livre
-| Phase | Âge | Contenu |
+## La structure
+| Partie | Âge | Chapitres |
 |---|---|---|
-| **Prologue « Le Vide »** | 16-17 | Six chapitres, vie ordinaire, sans rien de criminel. Se ferme sur la mort du Vieux Lucien. |
-| **Chapitres 7-8** | dès 18 | L'héritage, la dette, le carnet, la rencontre avec les créanciers (matière : QCM 25-47). |
-| **Acte II « Les rois du béton »** | à raccorder | Ch. 9-18 : l'homme qui connaissait Lucien, les deux organisations, le premier royaume, les alliances, les quatre hommes, le dernier témoin, la guerre, le père biologique, la justice, la chambre 214. |
-| **Partie IV « Le trône de Marseille »** | à raccorder | Ch. 19-23 : les places laissées par les absents, la grande réunion, les derniers adversaires, le face-à-face, le dernier héritage. |
-| **Partie V « Le patron de Marseille »** | à raccorder | Ch. 24-25 : une seule ville, le dernier royaume. |
-| **Épilogue « Marseille n'oublie pas »** | — | Ch. 26-28 : la dernière visite, le successeur, « Chouf ». |
+| **Prologue « Le Vide »** | 17 | 1-6 : vie ordinaire ; Serge disparaît ; Lucien meurt |
+| **Avant la campagne** | 18 | 7-8 : le carnet, le représentant, il dit oui |
+| **Acte II « Les rois du béton »** | 19-25 | 9-18 : le père, la guerre, Ilyès, les quatre, le témoin, Toine, la justice |
+| **Partie IV « Le trône de Marseille »** | 26-34 | 19-23 : Dolorès malade, la grande réunion, Vespa, Mercadal, l'arrêt d'Aix |
+| **Partie V « Le patron de Marseille »** | 35-37 | 24-25 : détention, mort de Dolorès, chute de l'Armateur, mort de Toine |
+| **Épilogue « Marseille n'oublie pas »** | 37-38 | 26-28 : le cimetière, le successeur (22 ans), Chouf + « Ce qu'ils sont devenus » |
 
-Les âges de la continuation sont à raccorder (elle dit « les mois passent », « les années passent »). Les anciennes parties (I « Cinq ans de dette » 18-23, II « Ce qu'on tient » 23-28, III « La ville qui change » 28-33, IV « L'héritage » 33-38, années longues 38-58) restent la grille d'âges pour placer les scènes de référence.
+## La fin : « Le Dernier Royaume »
+Il ne tient aucune rue : il tient les dettes. On l'appelle pour qu'une guerre s'arrête ; la Compagnie et Tramontane lui doivent de l'argent ; il a pris la place de l'Armateur. Il a la vérité sur son père, une partie de l'héritage. Il a perdu Ilyès, Toine, sa mère, Lina, Sab, et une partie de lui-même. Son dossier est au parquet national ; d'autres attendent sa place ; la Belle de Mai ne s'est jamais rangée derrière lui.
 
-## La fin retenue : « Le Dernier Royaume »
-Le protagoniste devient la figure dominante de Marseille et de ses réseaux : respecté ici, craint là, détesté ailleurs. Il a la vérité sur son père, une partie de l'héritage, une position qu'il n'imaginait pas. Il a perdu des amis, des années, une partie de lui-même. Le narcotrafic continue de détruire des vies ; d'autres attendent sa place. Dernière visite au cimetière (l'ami d'enfance, puis Lucien) ; un jeune ambitieux lui sert de miroir : *le pouvoir, ce n'est pas seulement faire baisser les yeux aux autres, c'est aussi ne plus pouvoir regarder les siens dans les yeux.*
-
-Phrase finale : *« Marseille ne dort jamais. Marseille n'oublie jamais. Et désormais, Marseille connaît son nom. »*
-Phrase emblématique : *« On voulait tous sortir du quartier. Finalement, c'est le quartier qui nous a jamais quittés. »*
-
-Les autres fins du projet (Chute, Cercueil, Fantôme, Témoin, Sortie amère, Héritier, Trône, Ville vide…) restent dans le système du jeu ; le livre écrit celle-ci.
+*« Marseille ne dort jamais. Marseille n'oublie jamais. Et désormais, Marseille connaît son nom. »*
+*« On voulait tous sortir du quartier. Finalement, c'est le quartier qui nous a jamais quittés. »*
 
 ## Les conséquences (ce que le livre doit faire sentir)
-Justice (garde à vue, parloir, procès, sursis, auditions), corps (usure, blessures, coma, séquelles), famille (la mère vieillit, le couple se défait, un enfant grandit), réputation du quartier, dettes, voisinage, argent sale contre vie normale, retombées sur les proches. Détail : `20-consequences.md`. Les chiffres du jeu ne doivent **pas** apparaître dans le livre.
+Justice (garde à vue, parloir, procès, contrôle judiciaire, détention provisoire), corps (usure, blessures, coma, séquelles, dialyse), famille (la mère vieillit et meurt, le frère en prison, le couple qui se défait), réputation du quartier, dettes, voisinage, argent sale contre vie normale. Détail : `20-consequences.md`. Les chiffres du jeu n'apparaissent **pas** dans le livre.
 
 ## L'année noire (toile de fond)
-Janvier : l'anniversaire de Lucien. Avril : fin de la trêve hivernale, les expulsions reprennent. Juin : fin de l'école. Juillet-août : nuits chaudes. Septembre : la rentrée. Novembre : la Toussaint à Saint-Pierre. Décembre : les parloirs de Noël. Toute l'année : soirs de match, 15 août, Carnaval (en bruit de fond).
+Janvier : l'anniversaire de Lucien. Avril : fin de la trêve hivernale. Juin : fin de l'école. Juillet-août : nuits chaudes. Septembre : la rentrée. Novembre : la Toussaint à Saint-Pierre. Décembre : les parloirs de Noël. Toute l'année : soirs de match, 15 août, Carnaval (en bruit de fond).
 
 ## Décisions déjà prises (ne pas rediscuter)
 - Pas de QCM ni de dialogue à options dans le jeu ; le livre raconte.
-- Narration : « je », protagoniste masculin, point de vue unique (QCM 8).
-- Marseille réelle pour les lieux ; tout le reste inventé ; l'OM autorisé comme décor ; rue d'Aubagne hors du livre ; aucune cité nommée comme repaire.
-- Mineurs : jamais acteurs d'une scène criminelle, jamais un gain ; pas d'âge précis dans les scènes sensibles.
-- Années non datées. Le téléphone s'appelle « le Fil ».
-- Point de départ : Belle de Mai.
-- Fin du livre : « Le Dernier Royaume ».
+- Narration : « je », protagoniste masculin, point de vue unique.
+- Marseille réelle pour les lieux ; tout le reste inventé ; l'OM en décor ; rue d'Aubagne hors du livre ; aucune cité nommée ; aucune bande réelle.
+- Mineurs : jamais à l'écran dans une scène criminelle ; le successeur du ch. 27 a 22 ans.
+- Années non datées (calendrier caché pour l'auteur). Le téléphone s'appelle « le Fil ».
+- Fin : « Le Dernier Royaume », version réaliste (`SCENARIO-REVISE.md` §10).
 
-## Questions encore ouvertes (à demander à l'utilisateur, ne pas trancher seul)
-- **Prénom** (et nom) du protagoniste.
-- **Qui est l'ami d'enfance dans le coma** (chapitre 18) : Toine ou un autre ? Ne pas fusionner d'office.
-- **Noms** des deux organisations rivales et du responsable dont la disparition lance la guerre ; noms des quatre manipulateurs.
-- **Où l'Armateur, le Velours, le Notaire et Sab entrent** dans les chapitres 9 à 28.
-- **Dolorès** : moment de sa maladie et de sa mort (ne pas la faire mourir plus tôt sans décision).
-- **Âges** exacts des chapitres 9 à 28.
-- Contenu des **chapitres 7 et 8**.
+## Questions encore ouvertes
+- **Prénom** du héros.
+- Vérification par un avocat des points de droit ; vérification des noms inventés (homonymes).
 
 
 ---
@@ -231,6 +229,19 @@ Janvier : l'anniversaire de Lucien. Avril : fin de la trêve hivernale, les expu
 - **[21-19] Odile Ravel, 68 ans, Saint-Mauront (3e), présidente d'une amicale de locataires.** [40, 65, 55, 80, 70] Relations : amie de Madame Zohra (n° 15) ; adversaire polie de Gérard Faure (n° 21). *Arc :* mène les réunions, les pétitions ; 28+ tombe malade ; 35+ passe le flambeau à une jeune, ou le quartier se vide.
 - **[21-20] Gaëtan Mercier, 28 ans, Saint-Marcel (11e), mécanicien.** [55, 50, 65, 55, 60] Relations : ancien camarade de Toine (n° 16) ; son garage peut devenir une **façade** (`13`, secteur Garage) ; fournit Loïc (n° 5) en pièces. *Arc :* 25-30 monte son garage ; 30-35 une offre l'attire (le protagoniste, un rival) ; 38+ prospère légalement, ou l'Éveil le rattrape.
 
+## Personnages ajoutés ou précisés après relecture (26 novembre)
+*Détail dans `SCENARIO-REVISE.md`. Tous inventés, tous adultes.*
+- **Toine Ricard** (n° 16) : touché à 25 ans à côté du héros, coma, séquelles, meurt douze ans plus tard. Son arc d'origine (« réussit ou s'écroule ») est remplacé.
+- **Ilyès Camara**, 21 ans à sa mort : ami d'enfance du héros, petit frère de Nabil (n° 1). Tué au ch. 11, corps rapatrié.
+- **Nabil « Jumelles »** (n° 1) : réclame vengeance pour Ilyès, puis passe chez Tramontane (ch. 15).
+- **Vincent Rouvier** : le père biologique, mort dans un « accident » organisé. **Josiane** : élevée comme sa sœur, voulait lui rendre les biens. **Ramón Marquès** : le patriarche, grand-père de Dolorès.
+- **Henri Castellan**, **Jean-Claude Mercadal**, **Jean-Claude Arnaud « le Ruban »**, **Roland Esposito** : les quatre manipulateurs.
+- **Serge Lanza** : l'associé de Lucien, disparu au prologue. **Kader « Tampon »** : lié aux deux camps, disparu au ch. 10.
+- **Vespa** : figure de Tramontane, arrêté et transféré au ch. 21.
+- **Mme Ferrand**, 84 ans : la locataire du bien occupé.
+- **Rosalie Vidal** (n° 7) et **Tigran Hovsepian** (n° 8) appartiennent à **la Compagnie** ; **Bastien Roux** (n° 9) à **Tramontane**. Dans le livre, on ne dit pas « cheffe d'arrondissement » mais « celle qu'on écoute sur tout le littoral nord ».
+- **Roger Mazet** (n° 11 de `21`) : fait la proposition du ch. 8. **Jean-Mi Roustan** (n° 5 de `21`) : l'homme qui connaissait Lucien (ch. 9). **Salomé Benhamou** (n° 6 de `21`) : l'avocate du héros. **Tonio Ferrara** (n° 3) : meurt au ch. 21.
+
 
 ---
 
@@ -238,56 +249,31 @@ Janvier : l'anniversaire de Lucien. Avril : fin de la trêve hivernale, les expu
 
 *Tout est écrit à la **première personne** (« je », protagoniste masculin). Chaque chapitre est une **scène de vie**, pas un menu : on raconte ce qui arrive, pas ce que « le joueur choisit ». Quand une scène de référence offrait des options (dans `22` et `24`), choisis **la version la plus plausible** pour le personnage, ou écris plusieurs lectures dans des chapitres différents. Le jeu n'a ni QCM ni dialogue à options.*
 
-## Prologue « Le Vide » (16-17 ans, sans tâche criminelle)
+## Les 28 chapitres
 
-1. **Le Quotidien** : le matin, la mère, le bus, le quartier, un match de l'OM sur un écran. (Début déjà écrit dans `27-le-livre.md`.)
-2. **Les Visages** : la mère (Dolorès), le grand frère (Walid), la prof (Claire Aubanel), l'entraîneur (Rachid Belaïd), la voisine (Madame Zohra), le Vieux Lucien. Deux demandes contradictoires.
-3. **La Promesse** : une promesse à quelqu'un, et quelqu'un d'autre demande l'inverse. Aucune bonne réponse.
-4. **Le Bruit** : une rumeur sur un voisin, trois versions, aucune vraie en entier.
-5. **Les Absents** : un adulte ne rentre pas. La famille attend, chacun interprète.
-6. **Le Premier Choix** : trois problèmes le même jour (la mère épuisée, un dossier proposé par la prof, le Vieux Lucien malade qui demande à le voir), un seul traité ; puis la mort du Vieux Lucien. (Raconté comme un choix fait, sans menu.)
+**Le détail révisé de chaque chapitre (âge, saison, lieu, ce qui arrive, ce qu'on apprend, ce qu'on perd) est dans `SCENARIO-REVISE.md` §8.** Écris à partir de là. Rappel des titres :
 
-## Chapitres 7 et 8 (à écrire, entre le prologue et « Le Dernier Royaume »)
+**Prologue « Le Vide »** (17 ans, une année scolaire, aucune tâche criminelle)
+1. Le Quotidien · 2. Les Visages · 3. La Promesse · 4. Le Bruit · 5. Les Absents (Serge Lanza ne rentre pas) · 6. Le Premier Choix (il choisit sa mère ; Lucien meurt). Début du ch. 1 déjà écrit dans `27-le-livre.md`.
 
-Pas encore rédigés. Ils doivent amener le protagoniste, à partir de 18 ans, jusqu'à la rencontre avec les créanciers, à partir des arbitrages de `DOSSIER-NARRATIF-INTEGRAL.md` (§6 à §8, QCM 25 à 47) : la dette et l'héritage de Lucien, le carnet de comptes, l'associé disparu, la parenté cachée et le père biologique (encore partiels), le représentant unique des créanciers, le refus de payer. Une proposition existe : `COMPLEMENTS-CONTINUITE-CH7-8.md` §8 (ch. 7 « Les comptes qui restent », ch. 8 « Le représentant »). Elle n'est pas encore validée : la faire confirmer par l'utilisateur avant d'écrire.
+**Avant la campagne** (18 ans)
+7. Les comptes qui restent · 8. Le représentant (le Notaire ; il refuse de payer ; il dit oui à Roger Mazet)
 
-## « Le Dernier Royaume » (chapitres 9 à 28, trajectoire approuvée)
+**Acte II · Les rois du béton** (19-25 ans)
+9. L'homme qui connaissait Lucien · 10. Les deux Marseille · 11. Le premier royaume · 12. Les alliances · 13. Les quatre hommes · 14. Le dernier témoin · 15. Le sang sur les façades · 16. Le père biologique · 17. Le prix de la vérité · 18. La chambre 214
 
-Résumés complets : `DOSSIER-NARRATIF-INTEGRAL.md` §15. À réécrire en roman, à la première personne, sans changer les événements.
+**Partie IV · Le trône de Marseille** (26-34 ans)
+19. Les absents laissent des places · 20. La grande réunion · 21. Les derniers adversaires · 22. Le dernier face-à-face · 23. Le dernier héritage
 
-**Acte II · Les rois du béton**
-9. **L'homme qui connaissait Lucien** : un inconnu appelle, rendez-vous sous la pluie, photos du père biologique avec quatre hommes.
-10. **Les deux Marseille** : deux organisations, un responsable lié aux deux camps disparaît, représailles ; il refuse de choisir.
-11. **Le premier royaume** : loyautés, intérêts, une trahison, une rumeur, une attaque ; il perd un ami ; les obsèques.
-12. **Les alliances** : on le consulte ; il refuse les deux camps ; les dettes ont financé des intérêts territoriaux.
-13. **Les quatre hommes** : quatre motivations, un seul but ; Lucien trompé, mais pas innocent.
-14. **Le dernier témoin** : il a peur, accepte, meurt avant d'avoir tout dit ; un document refait surface.
-15. **Le sang sur les façades** : la guerre culmine, descentes de police ; un homme qu'il voyait comme un frère passe chez l'adversaire.
-16. **Le père biologique** : les archives, la lettre de Lucien.
-17. **Le prix de la vérité** : la justice rouvre les anciennes affaires ; il est entendu ; son avocat le prévient.
-18. **La chambre 214** : l'ami d'enfance se réveille du coma (identité à confirmer).
+**Partie V · Le patron de Marseille** (35-37 ans)
+24. Une seule ville · 25. Le dernier royaume
 
-**Partie IV · Le trône de Marseille**
-19. **Les absents laissent des places**
-20. **La grande réunion**
-21. **Les derniers adversaires**
-22. **Les quatre manipulateurs, le dernier face-à-face**
-23. **Le dernier héritage** : la lettre du père à un enfant qui n'avait pas encore grandi.
-
-**Partie V · Le patron de Marseille**
-24. **Une seule ville**
-25. **Le dernier royaume**
-
-**Épilogue · Marseille n'oublie pas**
-26. **La dernière visite** : le cimetière, l'ami d'enfance, puis Lucien.
-27. **Le successeur**
-28. **Chouf** : Marseille la nuit, un nouveau message. Phrase finale et phrase emblématique : voir `02-canon.md`.
-
-**À raccorder en écrivant :** les âges (grille ci-dessous), l'Armateur, le Velours, le Notaire et Sab (absents des résumés 9-28 mais à garder), et les personnages de `03-distribution.md`, qui peuvent porter les rôles encore anonymes (l'ami tué au ch. 11, le traître du ch. 15, l'avocat du ch. 17) **seulement si l'utilisateur le valide**.
+**Épilogue · Marseille n'oublie pas** (37-38 ans)
+26. La dernière visite · 27. Le successeur · 28. Chouf (avec « Ce qu'ils sont devenus »)
 
 ## Matière pour les parties I à IV (scènes de référence `E`)
 
-*Les scènes ci-dessous sont de la matière : elles se placent par âge entre les chapitres, peuvent être déplacées ou adaptées, mais ne remplacent pas la trajectoire du « Dernier Royaume ».*
+*Les scènes ci-dessous sont de la matière. **Leurs âges d'origine sont remplacés par la table de `SCENARIO-REVISE.md` §9** (par exemple E35, les obsèques de la mère, passe à 36 ans au ch. 24 ; E40 est supprimée ; E28-E39 deviennent des lignes de « Ce qu'ils sont devenus »).*
 
 Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24` : compléments). La première ligne en italique donne âge, lieu et personnages.
 
@@ -315,7 +301,7 @@ Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24`
 - **E16 · Ils vont publier** — *30 ans · Cours Julien (6e) · Hugo Tavernier (n° 8 de `21`), La Pigiste (`10`)*
 - **E17 · Loïc** — *31 ans · Saint-Barnabé (12e) · Loïc Marchetti (n° 5), Bastien Roux (n° 9)*
 - **E18 · Le Cadet propose** — *32 ans · Mazargues (9e) · Bastien Roux (n° 9)*
-- **E19 · La mère malade** — *33 ans · Saint-Just (13e) · Dolorès (n° 13), Soraya (n° 1 de `21`)*
+- **E19 · La mère malade** — *33 ans, la rechute (ch. 21) · Saint-Just (13e) · Dolorès (n° 13), Soraya (n° 1 de `21`)*
 - **E20 · Les chiffres de Prisca** — *33 ans · Évêché · Prisca Ndoye (n° 19), Hugo Tavernier (n° 8 de `21`)*
 - **E21 · Le créancier** — *34 ans · Joliette (2e) · Sab (`10`), Madeleine Pagès (n° 14)*
 - **E22 · Convocation à l'école** — *35 ans · Saint-Pierre (5e) · une institutrice (hors champ), Hélène Caron (n° 3 de `21`)*
@@ -334,12 +320,12 @@ Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24`
 - **E32 · L'audience tardive** — *45 ans · Palais de justice (1er) · Marianne Léotard (n° 17 de `21`), Salomé Benhamou*
 - **E33 · Le Syndic vend** — *46 ans · 6e et 4e · Gérard Faure (n° 21), Odile Ravel (n° 19 de `21`)*
 - **E34 · Le livre de Hugo** — *47 ans · Cours Julien (6e) · Hugo Tavernier (n° 8 de `21`)*
-- **E35 · Les obsèques de la mère** — *48 ans · Belle de Mai (3e) · Dolorès (n° 13), Père Anselme (n° 24)*
+- **E35 · Les obsèques de la mère** — *36 ans (ch. 24 ; anciennement 48) · Belle de Mai (3e) · Dolorès (n° 13), Père Anselme (n° 24)*
 - **E36 · Brigitte témoigne** — *50 ans · Joliette (2e) · Brigitte Alessi (n° 22), Marcel Gianni (n° 2 de `21`)*
 - **E37 · La retraite de Rachid** — *52 ans · Saint-Mauront (3e) · Rachid Belaïd (n° 17), Dédé (n° 4 de `21`)*
 - **E38 · Le dernier balcon** — *53 ans · Saint-Mauront (3e) · Madame Zohra (n° 15)*
 - **E39 · Je te remplace** — *55 ans · Mazargues (9e) · Bastien Roux (n° 9), Loïc (n° 5)*
-- **E40 · Le dernier repas** — *58 ans · Endoume (7e) · Lina Bouzid ou Yann Delrieu (n° 14, 15 de `21`), Toine Ricard (n° 16)*
+- ~~**E40 · Le dernier repas**~~ (supprimée : Toine meurt à 37 ans) — *58 ans · Endoume (7e) · Lina Bouzid ou Yann Delrieu (n° 14, 15 de `21`), Toine Ricard (n° 16)*
 
 ### Compléments (`24`), jeune adulte (18 à 28 ans)
 
@@ -368,9 +354,9 @@ Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24`
 `25-evenements-inspires-du-reel.md` : 30 événements (R01 à R30) à glisser comme toile de fond entre les chapitres (mistral, canicule, grèves, soir de match, chantier, tempête…). Jamais d'affaire ni de personne réelle.
 
 
-## Années longues et épilogue
+## Épilogue
 
-L'épilogue du livre est celui du « Dernier Royaume » (chapitres 26 à 28). Les jalons par âge de `18` §4.3 servent à placer les scènes tardives ; l'idée « Ce qu'ils sont devenus » (un paragraphe par visage : arrêté, parti, mort, devenu père, chef, témoin) peut nourrir le chapitre 28 si l'utilisateur le souhaite. Les pertes sont écrites, jamais mises en scène.
+Le livre s'arrête à 38 ans. L'épilogue est celui des chapitres 26 à 28 ; le ch. 28 se termine par « Ce qu'ils sont devenus », un paragraphe par visage (arrêté, parti, mort, devenu père, témoin). Les pertes sont écrites, jamais mises en scène.
 
 
 ---
@@ -381,16 +367,16 @@ L'épilogue du livre est celui du « Dernier Royaume » (chapitres 26 à 28). Le
 
 ## Règles d'écriture (rappel)
 - **Première personne : « je », protagoniste masculin** (QCM 8, remplace l'ancien « tu » sans genre). Point de vue unique ; prénom pas encore fixé (ne pas l'inventer).
-- Référence complète : `livre/DOSSIER-NARRATIF-INTEGRAL.md` (consolidation du 26 novembre), qui fait foi en cas de contradiction.
+- Référence : `livre/SCENARIO-REVISE.md` (après relecture), qui fait foi en cas de contradiction.
 - Noir réaliste : conséquences d'abord, rien de glorifié, aucun mode d'emploi.
 - Lieux et institutions réels comme décor ; personnes, bandes et médias 100 % fictifs ; pas d'affaire, de date ni de victime réelles ; pas de rue d'Aubagne (`17b`).
-- Le prologue (16-17 ans) ne contient aucune tâche criminelle ; les adultes qui cherchent à utiliser un adolescent sont montrés comme des adultes qui abusent de lui.
+- Le prologue (17 ans) ne contient aucune tâche criminelle ; les adultes qui cherchent à utiliser un adolescent sont montrés comme des adultes qui abusent de lui.
 - Personnages : `18` et `21`. Conséquences : `20`. Scènes de référence : `22`, `24`. Événements de ville : `25`. Lieux : `26`.
 
 ## Architecture
 | Partie | Âge | Contenu |
 |---|---|---|
-| **Prologue « Le Vide »** | 16-17 | Six chapitres courts, la vie ordinaire, jusqu'à la mort du Vieux Lucien (`14` §4). |
+| **Prologue « Le Vide »** | 17 | Six chapitres courts, la vie ordinaire, jusqu'à la mort du Vieux Lucien (`14` §4). |
 | **I. Cinq ans de dette** | 18-23 | La dette de Lucien et ce qu'elle fait à une famille. |
 | **II. Ce qu'on tient** | 23-28 | Tenir un quartier, ou le perdre. |
 | **III. La ville qui change** | 28-33 | Le chantier, l'argent propre, la vie normale qui s'invite. |
@@ -400,7 +386,7 @@ L'épilogue du livre est celui du « Dernier Royaume » (chapitres 26 à 28). Le
 
 **Le fil :** une seule histoire, celle de ce que la dette et l'héritage d'un vieil homme font à une famille, à un quartier et à une ville.
 
-**Trajectoire et fin retenues :** après le prologue et les chapitres 7-8, la suite « Le Dernier Royaume » (chapitres 9 à 28 : Acte II « Les rois du béton », Partie IV « Le trône de Marseille », Partie V « Le patron de Marseille », Épilogue « Marseille n'oublie pas »). Le protagoniste devient la figure dominante de Marseille ; il a le royaume, pas la paix. Plan : `livre/04-plan-des-chapitres.md`. La grille d'âges ci-dessus sert à placer les scènes.
+**Trajectoire et fin retenues :** après le prologue et les chapitres 7-8, la suite « Le Dernier Royaume » (chapitres 9 à 28 : Acte II « Les rois du béton », Partie IV « Le trône de Marseille », Partie V « Le patron de Marseille », Épilogue « Marseille n'oublie pas »). Le héros finit par tenir les dettes de la ville, à la place de l'Armateur ; il a le royaume, pas la paix. **Chapitres, âges et noms : `livre/SCENARIO-REVISE.md`**, qui remplace la grille d'âges ci-dessus (le livre va de 17 à 38 ans).
 
 ## Prologue « Le Vide »
 

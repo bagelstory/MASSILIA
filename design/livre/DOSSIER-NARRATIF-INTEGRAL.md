@@ -1,3 +1,5 @@
+> **Note du 26 novembre (soir)** : ce dossier reste la source des arbitrages QCM. Les contradictions qu'il signale (§21) sont tranchées dans `SCENARIO-REVISE.md`, qui fait foi pour la trajectoire, les âges, les noms et les chapitres.
+
 CHOUF
 DOSSIER NARRATIF INTÉGRAL — VERSION DE CONSOLIDATION
 Document de travail de référence

@@ -1,3 +1,5 @@
+> **Remplacé en partie le 26 novembre (soir)** par `SCENARIO-REVISE.md`, qui tranche les points « À ARBITRER » ci-dessous (sauf le prénom) et remplace les propositions de chapitres 7 et 8.
+
 CHOUF — DOSSIER DE CONTINUITÉ NARRATIVE
 Compléments, chronologie et raccords manquants
 Version de travail — 26 novembre 2026
@@ -54,10 +56,10 @@ Le coma ne doit pas être transformé automatiquement en décès. Le devenir ult
 ============================================================
 
 [ÉLÉMENTS DE RÉFÉRENCE RETROUVÉS]
-Les échanges antérieurs évoquent explicitement la DZ Mafia et le réseau historiquement associé à Yoda comme références organisationnelles.
+Les échanges antérieurs citaient des organisations réelles comme références d'ambiance. Leurs noms ont été retirés : le livre est 100 % fictif (règle 5).
 
 [À ARBITRER — NOMS DANS LA FICTION]
-Aucun nom canonique de deux organisations fictives n'a été retrouvé. DZ Mafia et Yoda ne doivent donc pas être présentés comme les noms définitivement retenus pour les organisations du roman. Il reste à décider :
+Aucun nom canonique de deux organisations fictives n'a été retrouvé. Aucune organisation réelle ne peut servir de nom. Il reste à décider :
 - le nom de l'organisation dominante à laquelle se rattache le premier réseau ;
 - le nom de l'organisation concurrente ou rivale ;
 - leur territoire d'influence respectif ;

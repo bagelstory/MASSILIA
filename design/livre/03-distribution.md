@@ -48,3 +48,16 @@
 - **[21-18] Mamadou Sylla, 39 ans, Belsunce (1er), livreur à vélo, ancien étudiant.** [60, 55, 60, 50, 40] Relations : connaît Ève (n° 2) et Basse (n° 10) ; fait la route de nuit avec Brigitte (n° 22). *Arc :* plateformes, précarité, collectif de livreurs ; 28+ cofonde une coopérative ; 38+ réussit ou s'effondre.
 - **[21-19] Odile Ravel, 68 ans, Saint-Mauront (3e), présidente d'une amicale de locataires.** [40, 65, 55, 80, 70] Relations : amie de Madame Zohra (n° 15) ; adversaire polie de Gérard Faure (n° 21). *Arc :* mène les réunions, les pétitions ; 28+ tombe malade ; 35+ passe le flambeau à une jeune, ou le quartier se vide.
 - **[21-20] Gaëtan Mercier, 28 ans, Saint-Marcel (11e), mécanicien.** [55, 50, 65, 55, 60] Relations : ancien camarade de Toine (n° 16) ; son garage peut devenir une **façade** (`13`, secteur Garage) ; fournit Loïc (n° 5) en pièces. *Arc :* 25-30 monte son garage ; 30-35 une offre l'attire (le protagoniste, un rival) ; 38+ prospère légalement, ou l'Éveil le rattrape.
+
+## Personnages ajoutés ou précisés après relecture (26 novembre)
+*Détail dans `SCENARIO-REVISE.md`. Tous inventés, tous adultes.*
+- **Toine Ricard** (n° 16) : touché à 25 ans à côté du héros, coma, séquelles, meurt douze ans plus tard. Son arc d'origine (« réussit ou s'écroule ») est remplacé.
+- **Ilyès Camara**, 21 ans à sa mort : ami d'enfance du héros, petit frère de Nabil (n° 1). Tué au ch. 11, corps rapatrié.
+- **Nabil « Jumelles »** (n° 1) : réclame vengeance pour Ilyès, puis passe chez Tramontane (ch. 15).
+- **Vincent Rouvier** : le père biologique, mort dans un « accident » organisé. **Josiane** : élevée comme sa sœur, voulait lui rendre les biens. **Ramón Marquès** : le patriarche, grand-père de Dolorès.
+- **Henri Castellan**, **Jean-Claude Mercadal**, **Jean-Claude Arnaud « le Ruban »**, **Roland Esposito** : les quatre manipulateurs.
+- **Serge Lanza** : l'associé de Lucien, disparu au prologue. **Kader « Tampon »** : lié aux deux camps, disparu au ch. 10.
+- **Vespa** : figure de Tramontane, arrêté et transféré au ch. 21.
+- **Mme Ferrand**, 84 ans : la locataire du bien occupé.
+- **Rosalie Vidal** (n° 7) et **Tigran Hovsepian** (n° 8) appartiennent à **la Compagnie** ; **Bastien Roux** (n° 9) à **Tramontane**. Dans le livre, on ne dit pas « cheffe d'arrondissement » mais « celle qu'on écoute sur tout le littoral nord ».
+- **Roger Mazet** (n° 11 de `21`) : fait la proposition du ch. 8. **Jean-Mi Roustan** (n° 5 de `21`) : l'homme qui connaissait Lucien (ch. 9). **Salomé Benhamou** (n° 6 de `21`) : l'avocate du héros. **Tonio Ferrara** (n° 3) : meurt au ch. 21.
