@@ -3,7 +3,7 @@
 *Le scénario écrit comme un livre, **sans toucher au jeu**. Le jeu reste de la gestion de territoire pure et dure : pas de QCM, pas de dialogue à options. Ce livre est la mémoire commune de l'histoire (ce qui arrive aux personnages et à la ville), que le jeu pourra ensuite faire affleurer par ses événements et son journal. Écrit à deux, chapitre par chapitre.*
 
 ## Règles d'écriture (rappel)
-- **Première personne : « je », protagoniste masculin** (QCM 8, remplace l'ancien « tu » sans genre). Point de vue unique ; prénom pas encore fixé (ne pas l'inventer).
+- **Première personne : « je », protagoniste masculin** (QCM 8, remplace l'ancien « tu » sans genre). Point de vue unique. Il s'appelle Rafaël « Rafa » Marquès.
 - Référence : `livre/SCENARIO-REVISE.md` (après relecture), qui fait foi en cas de contradiction.
 - Noir réaliste : conséquences d'abord, rien de glorifié, aucun mode d'emploi.
 - Lieux et institutions réels comme décor ; personnes, bandes et médias 100 % fictifs ; pas d'affaire, de date ni de victime réelles ; pas de rue d'Aubagne (`17b`).

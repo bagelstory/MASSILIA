@@ -17,7 +17,7 @@
 
 ## Voix
 - **Première personne, protagoniste masculin** (QCM 8, remplace l'ancienne règle du « tu » sans genre). Immersion totale dans son point de vue, **aucun changement de point de vue**. Temps modulé selon les événements ; les souvenirs surgissent à partir d'un détail. Le lecteur peut parfois douter de sa perception.
-- **Son prénom n'est pas encore fixé** : ne l'invente pas. Ses proches l'appellent par des mots de relation (« mon fils », « petit », « frérot ») ; quand un prénom est indispensable, signale-le dans « À vérifier ».
+- **Il s'appelle Rafaël Marquès, « Rafa »** pour presque tout le monde ; « Rafaël » dans la bouche de sa mère quand elle est fâchée, et sur les papiers officiels. Comme il raconte, son prénom vient surtout des autres.
 - **Son apparence** (QCM 9), à glisser dans les scènes, jamais en fiche : mince et nerveux, taille moyenne, teint mat, cheveux noirs mi-longs, mâchoire marquée, regard fatigué, sourire reconnaissable, survêtements et baskets. Elle change avec les années.
 - **Noir réaliste** : phrases courtes, concrètes, peu d'adjectifs, pas de morale lourde. Un détail vrai vaut mieux qu'un effet.
 - **Marseille par les sens** : le mistral qui vide un boulevard, le linge au balcon, le bus en retard, l'odeur de la criée, le bruit du Vélodrome par-dessus les toits, les cages d'escalier, la lumière blanche d'août. Un lexique local dosé (voir `17` et `11`) ; ne force pas l'accent.

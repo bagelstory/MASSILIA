@@ -4,7 +4,7 @@
 *Mis à jour le 26 novembre (soir), après la relecture par trois scénaristes : **la référence est `SCENARIO-REVISE.md`**.*
 
 ## Ce qu'on te demande
-Écrire **le livre du jeu CHOUF** : un polar noir marseillais, chapitre par chapitre, raconté **à la première personne par un jeune homme de la Belle de Mai**, de 17 ans (prologue) à 38 ans. Le livre est le **scénario de référence** du jeu : il ne dépend d'aucune mécanique et ne la décrit pas.
+Écrire **le livre du jeu CHOUF** : un polar noir marseillais, chapitre par chapitre, raconté **à la première personne par Rafaël « Rafa » Marquès, un jeune homme de la Belle de Mai**, de 17 ans (prologue) à 38 ans. Le livre est le **scénario de référence** du jeu : il ne dépend d'aucune mécanique et ne la décrit pas.
 
 La trajectoire est fixée : un garçon qui veut comprendre ce que le Vieux Lucien lui a laissé (une dette, un réseau, des promesses, un héritage volé à son père biologique) est happé par les réseaux et les rapports de force de Marseille. Il cherche d'abord à protéger les siens ; il finit par prendre la place de celui qui tenait toutes les dettes de la ville. **Fin retenue : « Le Dernier Royaume »** : il a le royaume, pas la paix.
 
@@ -21,7 +21,7 @@ CHOUF est un **jeu de gestion de territoire** noir, 18+, sur la criminalité à 
 
 Exemple : les anciens fichiers parlaient d'un « tu » sans genre ; le QCM 8 a fixé **« je », masculin**. C'est le « je » qui s'applique.
 
-**Ne jamais inventer** le prénom du protagoniste ni une réponse de QCM manquante. Si tu as besoin d'un de ces éléments, demande.
+**Ne jamais inventer** une réponse de QCM manquante. Si tu as besoin d'un de ces éléments, demande.
 
 ## Comment travailler (le protocole)
 1. Écris **un chapitre à la fois**, 1 200 à 1 800 mots, **en français**, **à la première personne (« je »)**, dans la peau du protagoniste, sans jamais changer de point de vue. Temps modulé selon les événements ; souvenirs déclenchés par un détail. Ton noir sec, phrases courtes, détails concrets de Marseille (lumière, mistral, bruits, odeurs, bus, marchés).
@@ -47,7 +47,7 @@ Exemple : les anciens fichiers parlaient d'un « tu » sans genre ; le QCM 8 a f
 `27-le-livre.md` (début du livre déjà écrit), `18` et `21` (fiches complètes des personnages), `22` et `24` (scènes de référence), `25` (événements de ville), `26` (lieux et institutions connus), `20` (conséquences : justice, santé, famille, réputation, dettes), `17` (écriture de Marseille, lexique), `11` (le ton noir et le fil de la dette), `14` (le prologue). Ces fichiers sont antérieurs au QCM 8 : quand ils disent « tu », transpose en « je ».
 
 ## Premier message à envoyer à ChatGPT (à copier-coller)
-> Tu es l'auteur du livre de CHOUF, un polar noir marseillais tiré d'un jeu de gestion. Je te joins deux fichiers : `SCENARIO-REVISE.md` (la référence, chapitre par chapitre) et `DOSSIER-COMPLET.md` (règles, canon, personnages, plan, début du livre). Commence par `00-COMMENCE-ICI.md`, puis lis tout. Résume-moi en 10 lignes ce que tu as compris (le fil, la fin retenue, le ton, la voix, les règles, le protocole). Puis écris la suite du **chapitre 1 du prologue** à la **première personne, protagoniste masculin** (le début est dans `27-le-livre.md`), puis arrête-toi et attends ma validation. Respecte strictement `01-regles-et-ton.md`, et n'invente ni le prénom du protagoniste ni les réponses de QCM manquantes.
+> Tu es l'auteur du livre de CHOUF, un polar noir marseillais tiré d'un jeu de gestion. Je te joins deux fichiers : `SCENARIO-REVISE.md` (la référence, chapitre par chapitre) et `DOSSIER-COMPLET.md` (règles, canon, personnages, plan, début du livre). Commence par `00-COMMENCE-ICI.md`, puis lis tout. Résume-moi en 10 lignes ce que tu as compris (le fil, la fin retenue, le ton, la voix, les règles, le protocole). Puis écris la suite du **chapitre 1 du prologue** à la **première personne, protagoniste masculin** (le début est dans `27-le-livre.md`), puis arrête-toi et attends ma validation. Respecte strictement `01-regles-et-ton.md`. Le héros s'appelle Rafaël « Rafa » Marquès.
 
 
 ---
@@ -71,7 +71,7 @@ Exemple : les anciens fichiers parlaient d'un « tu » sans genre ; le QCM 8 a f
 
 ## Voix
 - **Première personne, protagoniste masculin** (QCM 8, remplace l'ancienne règle du « tu » sans genre). Immersion totale dans son point de vue, **aucun changement de point de vue**. Temps modulé selon les événements ; les souvenirs surgissent à partir d'un détail. Le lecteur peut parfois douter de sa perception.
-- **Son prénom n'est pas encore fixé** : ne l'invente pas. Ses proches l'appellent par des mots de relation (« mon fils », « petit », « frérot ») ; quand un prénom est indispensable, signale-le dans « À vérifier ».
+- **Il s'appelle Rafaël Marquès, « Rafa »** pour presque tout le monde ; « Rafaël » dans la bouche de sa mère quand elle est fâchée, et sur les papiers officiels. Comme il raconte, son prénom vient surtout des autres.
 - **Son apparence** (QCM 9), à glisser dans les scènes, jamais en fiche : mince et nerveux, taille moyenne, teint mat, cheveux noirs mi-longs, mâchoire marquée, regard fatigué, sourire reconnaissable, survêtements et baskets. Elle change avec les années.
 - **Noir réaliste** : phrases courtes, concrètes, peu d'adjectifs, pas de morale lourde. Un détail vrai vaut mieux qu'un effet.
 - **Marseille par les sens** : le mistral qui vide un boulevard, le linge au balcon, le bus en retard, l'odeur de la criée, le bruit du Vélodrome par-dessus les toits, les cages d'escalier, la lumière blanche d'août. Un lexique local dosé (voir `17` et `11`) ; ne force pas l'accent.
@@ -99,7 +99,7 @@ Une seule histoire : **ce que la dette et l'héritage d'un vieil homme font à u
 Question centrale : **« Jusqu'où peut-on aller pour protéger les siens ? »**
 
 ## Le héros
-- **Jeune homme, narrateur à la première personne** (QCM 8). Prénom **non fixé**.
+- **Rafaël Marquès, dit « Rafa »**, narrateur à la première personne (QCM 8). Il porte le nom de sa mère.
 - Belle de Mai (3e), Saint-Mauront voisin. **17 ans pendant tout le prologue**, 18 ans au ch. 7, **38 ans à la fin**.
 - Apparence (QCM 9) : mince, nerveux, taille moyenne, teint mat, cheveux noirs mi-longs, mâchoire marquée, regard fatigué, sourire reconnaissable, survêtements et baskets.
 - **Il entre dans les réseaux à 18 ans révolus, à la fin du ch. 8.** Montée lente, fragile, coûteuse.
@@ -169,10 +169,10 @@ Janvier : l'anniversaire de Lucien. Avril : fin de la trêve hivernale. Juin : f
 - Marseille réelle pour les lieux ; tout le reste inventé ; l'OM en décor ; rue d'Aubagne hors du livre ; aucune cité nommée ; aucune bande réelle.
 - Mineurs : jamais à l'écran dans une scène criminelle ; le successeur du ch. 27 a 22 ans.
 - Années non datées (calendrier caché pour l'auteur). Le téléphone s'appelle « le Fil ».
-- Fin : « Le Dernier Royaume », version réaliste (`SCENARIO-REVISE.md` §10).
+- Fin : « Le Dernier Royaume », version réaliste validée : il tient les dettes de la ville (`SCENARIO-REVISE.md` §10).
+- Prénom : **Rafaël « Rafa » Marquès**.
 
 ## Questions encore ouvertes
-- **Prénom** du héros.
 - Vérification par un avocat des points de droit ; vérification des noms inventés (homonymes).
 
 
@@ -366,7 +366,7 @@ Le livre s'arrête à 38 ans. L'épilogue est celui des chapitres 26 à 28 ; le 
 *Le scénario écrit comme un livre, **sans toucher au jeu**. Le jeu reste de la gestion de territoire pure et dure : pas de QCM, pas de dialogue à options. Ce livre est la mémoire commune de l'histoire (ce qui arrive aux personnages et à la ville), que le jeu pourra ensuite faire affleurer par ses événements et son journal. Écrit à deux, chapitre par chapitre.*
 
 ## Règles d'écriture (rappel)
-- **Première personne : « je », protagoniste masculin** (QCM 8, remplace l'ancien « tu » sans genre). Point de vue unique ; prénom pas encore fixé (ne pas l'inventer).
+- **Première personne : « je », protagoniste masculin** (QCM 8, remplace l'ancien « tu » sans genre). Point de vue unique. Il s'appelle Rafaël « Rafa » Marquès.
 - Référence : `livre/SCENARIO-REVISE.md` (après relecture), qui fait foi en cas de contradiction.
 - Noir réaliste : conséquences d'abord, rien de glorifié, aucun mode d'emploi.
 - Lieux et institutions réels comme décor ; personnes, bandes et médias 100 % fictifs ; pas d'affaire, de date ni de victime réelles ; pas de rue d'Aubagne (`17b`).

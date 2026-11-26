@@ -31,7 +31,7 @@ Aucune année n'apparaît dans le texte. Mais pour que la texture de chaque épo
 
 ## 3. Le héros
 
-- Jeune homme, narrateur à la **première personne**. Prénom toujours **non fixé** (suggestions des relecteurs, rien d'imposé : Rafaël « Rafa », Elias, Matéo).
+- **Rafaël Marquès, dit « Rafa »** (prénom validé par l'auteur le 26 novembre). Il porte le nom de sa mère : son père ne l'a jamais reconnu. Narrateur à la **première personne** ; ses proches disent « Rafa », Dolorès dit « Rafaël » quand elle est fâchée.
 - Né en septembre ; il a **17 ans pendant tout le prologue** (une année scolaire), **18 ans au chapitre 7**.
 - La Belle de Mai ; Dolorès a 44 ans au prologue ; **Walid a sept ans de plus que lui**.
 - Il **entre dans les réseaux à 18 ans révolus, à la fin du chapitre 8**, en acceptant une proposition. Le prologue ne contient aucune tâche criminelle. Ensuite, on ne montre jamais *comment* il travaille ; on montre *à qui il appartient* et *ce que ça coûte*.
@@ -184,7 +184,7 @@ Noms repris des factions déjà inventées pour le jeu (`05`), pour que le livre
 
 ## 10. Écarts assumés avec les arbitrages précédents
 
-- **Fin « Le Dernier Royaume »** : l'esprit est gardé (victoire extérieure, défaite intime ; « Marseille connaît son nom »). Mais « figure dominante de Marseille et de ses réseaux » devient **« celui qui tient les dettes de la ville »**, pour le réalisme. Cette fin fusionne « Le Dernier Royaume » et la fin « L'Héritier » du jeu.
+- **Fin « Le Dernier Royaume »** (version **validée par l'auteur** le 26 novembre) : l'esprit est gardé (victoire extérieure, défaite intime ; « Marseille connaît son nom »). Mais « figure dominante de Marseille et de ses réseaux » devient **« celui qui tient les dettes de la ville »**, pour le réalisme. Cette fin fusionne « Le Dernier Royaume » et la fin « L'Héritier » du jeu.
 - **Chapitre 21** : l'adversaire « disparaît de la scène » par **arrestation et transfert**, pas par un meurtre.
 - **Prologue** : 17 ans pour les six chapitres (au lieu de « 16-17 »).
 - **Durée** : le livre s'arrête à 38 ans ; les âges plus tardifs des anciennes scènes passent dans l'épilogue.
@@ -192,7 +192,6 @@ Noms repris des factions déjà inventées pour le jeu (`05`), pour que le livre
 - Les QCM 23 à 50 sont respectés ; les rôles laissés anonymes ont reçu des noms et des personnages de la distribution existante (Nabil, Ilyès, Roger Mazet, Jean-Mi Roustan, Salomé Benhamou, Tigran, Tonio).
 
 ## 11. Restent ouverts (à l'auteur)
-- Le **prénom** du héros.
 - La vérification des **points de droit** par un avocat (filiation et délai de 28 ans, ADN post mortem, prescription, détention provisoire, nullité).
 - Une vérification des **noms inventés** (homonymes réels).
 - Côté jeu (hors livre) : dans `03-prompts-illustrations.md`, « le Notaire » est un homme de 34 ans de la Compagnie ; dans le livre, c'est un homme d'une soixantaine d'années au service de l'Armateur. Renommer l'un des deux.

@@ -8,7 +8,7 @@ Une seule histoire : **ce que la dette et l'héritage d'un vieil homme font à u
 Question centrale : **« Jusqu'où peut-on aller pour protéger les siens ? »**
 
 ## Le héros
-- **Jeune homme, narrateur à la première personne** (QCM 8). Prénom **non fixé**.
+- **Rafaël Marquès, dit « Rafa »**, narrateur à la première personne (QCM 8). Il porte le nom de sa mère.
 - Belle de Mai (3e), Saint-Mauront voisin. **17 ans pendant tout le prologue**, 18 ans au ch. 7, **38 ans à la fin**.
 - Apparence (QCM 9) : mince, nerveux, taille moyenne, teint mat, cheveux noirs mi-longs, mâchoire marquée, regard fatigué, sourire reconnaissable, survêtements et baskets.
 - **Il entre dans les réseaux à 18 ans révolus, à la fin du ch. 8.** Montée lente, fragile, coûteuse.
@@ -78,8 +78,8 @@ Janvier : l'anniversaire de Lucien. Avril : fin de la trêve hivernale. Juin : f
 - Marseille réelle pour les lieux ; tout le reste inventé ; l'OM en décor ; rue d'Aubagne hors du livre ; aucune cité nommée ; aucune bande réelle.
 - Mineurs : jamais à l'écran dans une scène criminelle ; le successeur du ch. 27 a 22 ans.
 - Années non datées (calendrier caché pour l'auteur). Le téléphone s'appelle « le Fil ».
-- Fin : « Le Dernier Royaume », version réaliste (`SCENARIO-REVISE.md` §10).
+- Fin : « Le Dernier Royaume », version réaliste validée : il tient les dettes de la ville (`SCENARIO-REVISE.md` §10).
+- Prénom : **Rafaël « Rafa » Marquès**.
 
 ## Questions encore ouvertes
-- **Prénom** du héros.
 - Vérification par un avocat des points de droit ; vérification des noms inventés (homonymes).

@@ -4,7 +4,7 @@
 *Mis à jour le 26 novembre (soir), après la relecture par trois scénaristes : **la référence est `SCENARIO-REVISE.md`**.*
 
 ## Ce qu'on te demande
-Écrire **le livre du jeu CHOUF** : un polar noir marseillais, chapitre par chapitre, raconté **à la première personne par un jeune homme de la Belle de Mai**, de 17 ans (prologue) à 38 ans. Le livre est le **scénario de référence** du jeu : il ne dépend d'aucune mécanique et ne la décrit pas.
+Écrire **le livre du jeu CHOUF** : un polar noir marseillais, chapitre par chapitre, raconté **à la première personne par Rafaël « Rafa » Marquès, un jeune homme de la Belle de Mai**, de 17 ans (prologue) à 38 ans. Le livre est le **scénario de référence** du jeu : il ne dépend d'aucune mécanique et ne la décrit pas.
 
 La trajectoire est fixée : un garçon qui veut comprendre ce que le Vieux Lucien lui a laissé (une dette, un réseau, des promesses, un héritage volé à son père biologique) est happé par les réseaux et les rapports de force de Marseille. Il cherche d'abord à protéger les siens ; il finit par prendre la place de celui qui tenait toutes les dettes de la ville. **Fin retenue : « Le Dernier Royaume »** : il a le royaume, pas la paix.
 
@@ -21,7 +21,7 @@ CHOUF est un **jeu de gestion de territoire** noir, 18+, sur la criminalité à 
 
 Exemple : les anciens fichiers parlaient d'un « tu » sans genre ; le QCM 8 a fixé **« je », masculin**. C'est le « je » qui s'applique.
 
-**Ne jamais inventer** le prénom du protagoniste ni une réponse de QCM manquante. Si tu as besoin d'un de ces éléments, demande.
+**Ne jamais inventer** une réponse de QCM manquante. Si tu as besoin d'un de ces éléments, demande.
 
 ## Comment travailler (le protocole)
 1. Écris **un chapitre à la fois**, 1 200 à 1 800 mots, **en français**, **à la première personne (« je »)**, dans la peau du protagoniste, sans jamais changer de point de vue. Temps modulé selon les événements ; souvenirs déclenchés par un détail. Ton noir sec, phrases courtes, détails concrets de Marseille (lumière, mistral, bruits, odeurs, bus, marchés).
@@ -47,4 +47,4 @@ Exemple : les anciens fichiers parlaient d'un « tu » sans genre ; le QCM 8 a f
 `27-le-livre.md` (début du livre déjà écrit), `18` et `21` (fiches complètes des personnages), `22` et `24` (scènes de référence), `25` (événements de ville), `26` (lieux et institutions connus), `20` (conséquences : justice, santé, famille, réputation, dettes), `17` (écriture de Marseille, lexique), `11` (le ton noir et le fil de la dette), `14` (le prologue). Ces fichiers sont antérieurs au QCM 8 : quand ils disent « tu », transpose en « je ».
 
 ## Premier message à envoyer à ChatGPT (à copier-coller)
-> Tu es l'auteur du livre de CHOUF, un polar noir marseillais tiré d'un jeu de gestion. Je te joins deux fichiers : `SCENARIO-REVISE.md` (la référence, chapitre par chapitre) et `DOSSIER-COMPLET.md` (règles, canon, personnages, plan, début du livre). Commence par `00-COMMENCE-ICI.md`, puis lis tout. Résume-moi en 10 lignes ce que tu as compris (le fil, la fin retenue, le ton, la voix, les règles, le protocole). Puis écris la suite du **chapitre 1 du prologue** à la **première personne, protagoniste masculin** (le début est dans `27-le-livre.md`), puis arrête-toi et attends ma validation. Respecte strictement `01-regles-et-ton.md`, et n'invente ni le prénom du protagoniste ni les réponses de QCM manquantes.
+> Tu es l'auteur du livre de CHOUF, un polar noir marseillais tiré d'un jeu de gestion. Je te joins deux fichiers : `SCENARIO-REVISE.md` (la référence, chapitre par chapitre) et `DOSSIER-COMPLET.md` (règles, canon, personnages, plan, début du livre). Commence par `00-COMMENCE-ICI.md`, puis lis tout. Résume-moi en 10 lignes ce que tu as compris (le fil, la fin retenue, le ton, la voix, les règles, le protocole). Puis écris la suite du **chapitre 1 du prologue** à la **première personne, protagoniste masculin** (le début est dans `27-le-livre.md`), puis arrête-toi et attends ma validation. Respecte strictement `01-regles-et-ton.md`. Le héros s'appelle Rafaël « Rafa » Marquès.
