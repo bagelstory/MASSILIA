@@ -14,9 +14,9 @@ namespace Marseille.UI
     /// <summary>Écran du journal.</summary>
     public class JournalPanel : ListPanel
     {
-        private enum Filter { All, Losses, Gains, Police, Factions }
+        private enum Filter { All, Losses, Gains, Police, Factions, Story }
 
-        private static readonly string[] FilterNames = { "Tout", "Pertes", "Gains", "Police", "Rivaux" };
+        private static readonly string[] FilterNames = { "Tout", "Pertes", "Gains", "Police", "Rivaux", "Récit" };
         [Tooltip("Nombre maximal de cartes affichées.")]
         [SerializeField, Min(10)] private int maxLines = 80;
         private Filter filter = Filter.All;
@@ -120,6 +120,7 @@ namespace Marseille.UI
                 case Filter.Gains: return type == JournalType.Gain || type == JournalType.Quest || type == JournalType.Economy;
                 case Filter.Police: return type == JournalType.Police;
                 case Filter.Factions: return type == JournalType.Faction || type == JournalType.Attack;
+                case Filter.Story: return type == JournalType.Story;
             }
             return true;
         }
@@ -140,6 +141,7 @@ namespace Marseille.UI
                 case JournalType.Season: return "Saison";
                 case JournalType.End: return "Fin";
                 case JournalType.Shadow: return "Ombre";
+                case JournalType.Story: return "Récit";
             }
             return "Info";
         }
@@ -153,6 +155,7 @@ namespace Marseille.UI
                 case JournalType.Shadow: case JournalType.Info: case JournalType.Season: return config.uiInfo;
                 case JournalType.Gain: case JournalType.Quest: case JournalType.Economy: return config.uiPositive;
                 case JournalType.Police: case JournalType.Flux: return config.uiAccent;
+                case JournalType.Story: return config.uiWarning;
             }
             return config.uiText;
         }

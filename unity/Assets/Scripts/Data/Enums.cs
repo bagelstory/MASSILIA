@@ -94,7 +94,7 @@ namespace Marseille.Data
     public enum JournalType
     {
         Info = 0, Gain = 1, Loss = 2, Attack = 3, OperatorLost = 4, Police = 5,
-        Flux = 6, Economy = 7, Quest = 8, Faction = 9, Season = 10, End = 11, Shadow = 12
+        Flux = 6, Economy = 7, Quest = 8, Faction = 9, Season = 10, End = 11, Shadow = 12, Story = 13
     }
 
     /// <summary>Type d'objectif à atteindre dans une quête chiffrée.</summary>

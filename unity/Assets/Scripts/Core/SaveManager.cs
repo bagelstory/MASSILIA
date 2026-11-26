@@ -112,7 +112,7 @@ namespace Marseille.Core
             }
         }
 
-        /// <summary>Met une ancienne sauvegarde au format actuel (version 1 → 5 : ombre, peur, population, façades, hiérarchie, conséquences).</summary>
+        /// <summary>Met une ancienne sauvegarde au format actuel (version 1 → 6 : ombre, peur, population, façades, hiérarchie, conséquences, récit).</summary>
         /// <param name="data">État lu, modifié en place.</param>
         private static void Migrate(ref GameData data)
         {
@@ -133,6 +133,7 @@ namespace Marseille.Core
                 data.shadow = sh;
             }
             if (data.saveVersion < 5 || data.life.standings == null) data.life = ConsequenceData.Create();
+            if (data.story.fired == null) data.story = StoryState.Create();
             data.saveVersion = GameData.CurrentVersion;
         }
 

@@ -58,7 +58,7 @@ namespace Marseille.UI
             for (int i = 0; i < result.lines.Count && n < maxLines; i++, n++)
             {
                 JournalEntry e = result.lines[i];
-                Paragraph("· " + e.text, e.text.Length > 48 ? 2 : 1, e.type == JournalType.Loss || e.type == JournalType.OperatorLost || e.type == JournalType.Attack ? c.uiNegative : c.uiText);
+                Paragraph("· " + e.text, e.text.Length > 96 ? 3 : e.text.Length > 48 ? 2 : 1, e.type == JournalType.Story ? c.uiWarning : e.type == JournalType.Loss || e.type == JournalType.OperatorLost || e.type == JournalType.Attack ? c.uiNegative : c.uiText);
             }
             if (result.lines.Count == 0) Paragraph("Cycle calme.", 1, c.uiTextDim);
             FooterButton("Continuer", c.uiAccent, Continue);

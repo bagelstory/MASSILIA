@@ -25,6 +25,7 @@ namespace Marseille.Core
             manager.Register(new FacadeSystem());
             manager.Register(new GameEventSystem());
             manager.Register(new QuestSystem());
+            manager.Register(new StorySystem());
             manager.Register(new EndConditionSystem());
         }
     }
