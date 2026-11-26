@@ -33,6 +33,7 @@ Exemple : les anciens fichiers parlaient d'un « tu » sans genre ; le QCM 8 a f
 | Fichier | Contenu |
 |---|---|
 | `DOSSIER-NARRATIF-INTEGRAL.md` | **La référence** (consolidation du 26 novembre) : identité du récit, protagoniste, famille, héritage et père biologique, quatre manipulateurs, associé disparu et créanciers, organisations rivales, l'Armateur, le témoin, registre des QCM, suite « Le Dernier Royaume » (chapitres 9 à 28), fin retenue, points à réconcilier. |
+| `COMPLEMENTS-CONTINUITE-CH7-8.md` | **Compléments du 26 novembre (après-midi)** : repères d'âge confirmés, Dolorès malade vers 28 ans, rôles des manipulateurs, Lucien à double face, **propositions de chapitres 7 et 8** (à valider, pas encore canon) et liste des arbitrages à fermer. Les noms de bandes réelles qui y sont cités sont des références d'ambiance : **jamais** utilisés dans le livre. |
 | `01-regles-et-ton.md` | **Règles non négociables**, voix (« je » masculin), ton, exemples de ce qu'on fait et ne fait pas. |
 | `02-canon.md` | Le monde et l'histoire en résumé : le fil, le protagoniste, l'héritage, les manipulateurs, la dette, le terrain, la structure, la fin, les questions ouvertes. |
 | `03-distribution.md` | Les 44 personnages (nom, âge, quartier, rôle, caractère, arc). |

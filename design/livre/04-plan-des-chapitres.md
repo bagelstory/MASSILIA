@@ -13,7 +13,7 @@
 
 ## Chapitres 7 et 8 (à écrire, entre le prologue et « Le Dernier Royaume »)
 
-Pas encore rédigés. Ils doivent amener le protagoniste, à partir de 18 ans, jusqu'à la rencontre avec les créanciers, à partir des arbitrages de `DOSSIER-NARRATIF-INTEGRAL.md` (§6 à §8, QCM 25 à 47) : la dette et l'héritage de Lucien, le carnet de comptes, l'associé disparu, la parenté cachée et le père biologique (encore partiels), le représentant unique des créanciers, le refus de payer. Proposer un découpage à l'utilisateur avant d'écrire.
+Pas encore rédigés. Ils doivent amener le protagoniste, à partir de 18 ans, jusqu'à la rencontre avec les créanciers, à partir des arbitrages de `DOSSIER-NARRATIF-INTEGRAL.md` (§6 à §8, QCM 25 à 47) : la dette et l'héritage de Lucien, le carnet de comptes, l'associé disparu, la parenté cachée et le père biologique (encore partiels), le représentant unique des créanciers, le refus de payer. Une proposition existe : `COMPLEMENTS-CONTINUITE-CH7-8.md` §8 (ch. 7 « Les comptes qui restent », ch. 8 « Le représentant »). Elle n'est pas encore validée : la faire confirmer par l'utilisateur avant d'écrire.
 
 ## « Le Dernier Royaume » (chapitres 9 à 28, trajectoire approuvée)
 
