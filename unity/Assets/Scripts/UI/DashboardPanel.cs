@@ -25,6 +25,8 @@ namespace Marseille.UI
         private Text forecast;
         private Text network;
         private Text quests;
+        private Text chapter;
+        private Button readStory;
         private Button validate;
         private Button abandon;
         private Button retire;
@@ -43,6 +45,9 @@ namespace Marseille.UI
         {
             UiKit.Panel("Background", transform, config.uiBackground).raycastTarget = false;
             RectTransform col = UiKit.ScrollColumn(transform, config);
+            UiKit.Label(col, "Le livre", config.uiFontSizes.x, config.uiWarning);
+            chapter = MultiLine(col, 7, config);
+            readStory = UiKit.MakeButton(col, "Lire", config.uiButton, OnReadStory, config);
             UiKit.Label(col, "Indicateurs", config.uiFontSizes.x, config.uiText);
             territory = IndicatorBar.Create(col, "Territoire", config, ArtLibrary.Indicator("territoire"));
             treasury = IndicatorBar.Create(col, "Trésorerie", config, ArtLibrary.Indicator("tresorerie"));
@@ -81,8 +86,20 @@ namespace Marseille.UI
             forecast.text = ForecastText(d, c);
             network.text = NetworkText(d, c);
             quests.text = QuestsText(d, c);
+            chapter.text = StoryRules.Summary(d, c);
+            bool blocking = StoryRules.IsBlocking(d);
+            if (readStory != null)
+            {
+                readStory.gameObject.SetActive(d.story.HasPending);
+                UiKit.SetButtonText(readStory, blocking ? "Une décision t'attend" : "Lire la suite du livre");
+                readStory.targetGraphic.color = blocking ? c.uiWarning : c.uiButton;
+            }
             RefreshLife(d, c, gm.State == GameState.Planning);
-            if (validate != null) validate.interactable = gm.State == GameState.Planning;
+            if (validate != null)
+            {
+                validate.interactable = gm.State == GameState.Planning && !blocking;
+                UiKit.SetButtonText(validate, blocking ? "Décide d'abord (le livre)" : "Valider le cycle");
+            }
             if (retire != null)
             {
                 bool can = EndRules.CanRetire(d.currentCycle, c);
@@ -125,6 +142,12 @@ namespace Marseille.UI
             if (!confirmRetire) { confirmRetire = true; confirmAbandon = false; Refresh(); return; }
             confirmRetire = false;
             if (GameManager.Instance != null) GameManager.Instance.Retire();
+        }
+
+        /// <summary>Bouton « Lire » : rouvre la scène du livre en attente.</summary>
+        private void OnReadStory()
+        {
+            StoryOverlay.ShowIfPending();
         }
 
         /// <summary>Bouton « Valider le cycle ».</summary>

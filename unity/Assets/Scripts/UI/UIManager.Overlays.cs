@@ -15,6 +15,7 @@ namespace Marseille.UI
         [SerializeField] private OperatorDetailPopup operatorDetail;
         [SerializeField] private ResultOverlay resultOverlay;
         [SerializeField] private GameOverPanel gameOverPanel;
+        [SerializeField] private StoryOverlay storyOverlay;
 
         /// <summary>Crée et initialise les fenêtres ; l'écran des résultats prend la main après chaque cycle.</summary>
         /// <param name="config">Configuration.</param>
@@ -24,10 +25,12 @@ namespace Marseille.UI
             if (operatorDetail == null) operatorDetail = CreateOverlay<OperatorDetailPopup>("OperatorDetail");
             if (resultOverlay == null) resultOverlay = CreateOverlay<ResultOverlay>("Results");
             if (gameOverPanel == null) gameOverPanel = CreateOverlay<GameOverPanel>("GameOver");
+            if (storyOverlay == null) storyOverlay = CreateOverlay<StoryOverlay>("Story");
             quarterDetail.Initialize(this, config);
             operatorDetail.Initialize(this, config);
             resultOverlay.Initialize(this, config);
             gameOverPanel.Initialize(this, config);
+            storyOverlay.Initialize(this, config);
             if (resultsHandler == null) resultsHandler = resultOverlay;
         }
 

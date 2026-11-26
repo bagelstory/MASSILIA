@@ -85,6 +85,7 @@ namespace Marseille.Core
             BuildNewWorld(ref data);
             hasGame = true;
             AddJournal("Cycle 1. Ton réseau s'installe.", JournalType.Info, data.baseQuarterId);
+            StoryRules.Tick(ref data, config, 1, t => AddJournal(t, JournalType.Story, Owners.None));
             SetState(GameState.Planning);
             Save();
             EventBus.RaiseGameLoaded();
@@ -115,7 +116,7 @@ namespace Marseille.Core
         /// <returns>Vrai si un cycle a été résolu.</returns>
         public bool ValidateCycle()
         {
-            if (!hasGame || State != GameState.Planning) return false;
+            if (!hasGame || State != GameState.Planning || StoryRules.IsBlocking(data)) return false;
             SetState(GameState.Resolving);
             CycleResult result = cycleManager.Resolve(ref data, config);
             for (int i = 0; i < result.lines.Count; i++) EventBus.RaiseJournalEntry(result.lines[i]);
@@ -133,6 +134,27 @@ namespace Marseille.Core
                 EventBus.RaiseCycleResolved(result);
             }
             return true;
+        }
+
+        /// <summary>Le joueur tranche la décision du livre en attente (design/28).</summary>
+        /// <param name="option">Index de l'option.</param>
+        /// <returns>Vrai si la décision a été appliquée.</returns>
+        public bool ChooseStory(int option)
+        {
+            if (!hasGame || State == GameState.GameOver) return false;
+            if (!StoryRules.Choose(ref data, config, option, t => AddJournal(t, JournalType.Story, Owners.None))) return false;
+            Save();
+            EventBus.RaiseDataChanged();
+            return true;
+        }
+
+        /// <summary>Le joueur a lu les pages du livre en attente.</summary>
+        public void AcknowledgeStory()
+        {
+            if (!hasGame) return;
+            StoryRules.Acknowledge(ref data);
+            Save();
+            EventBus.RaiseDataChanged();
         }
 
         /// <summary>Le joueur a lu les résultats : retour à la planification.</summary>

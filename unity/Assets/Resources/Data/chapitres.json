@@ -1,0 +1,1906 @@
+{
+ "chapitres": [
+  {
+   "id": "c00",
+   "numero": 0,
+   "titre": "Le Vide",
+   "partie": "Prologue",
+   "lieu": "Belle de Mai",
+   "illustration": "c00",
+   "ageMin": 18,
+   "semainesMin": 0,
+   "ouverture": [
+    {
+     "texte": "L'année de tes dix-sept ans. Le bus ne passe jamais à l'heure, mais il passe. Ta mère part avant six heures. Sur la table, un mot : « Pain. Ne traîne pas. »",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Au printemps, Serge Lanza, l'associé du Vieux Lucien, n'est pas rentré un jeudi. Au commissariat, on a dit à sa femme : « Il est majeur, madame. » Elle a laissé la lumière du palier allumée trois nuits.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Fin juin, le même jour : ta mère fait un malaise au travail, le dossier de Mme Aubanel doit être rendu, et Lucien te fait demander depuis l'hôpital. Tu as choisi ta mère. Le dossier a expiré. Lucien est mort dans la nuit, après t'avoir fait demander deux fois.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [],
+   "cloture": [],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 0,
+    "capacite": 0,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c01",
+   "numero": 1,
+   "titre": "Les comptes qui restent",
+   "partie": "Avant la campagne",
+   "lieu": "Saint-Pierre · la Joliette",
+   "illustration": "c01",
+   "ageMin": 18,
+   "semainesMin": 3,
+   "ouverture": [
+    {
+     "texte": "Saint-Pierre. Castellan tient le cordon. Des hommes que personne ne salue. Une gerbe signée « A. ». Un homme en costume clair serre la main de Madeleine et te regarde : « On se verra quand vous serez majeur. »",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Tes dix-huit ans. Madeleine Pagès te remet la clé d'un box à Saint-Mauront, comme Lucien l'avait demandé. Dedans : un carnet, une enveloppe scellée, une photo de ta mère jeune.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Sab lit le carnet dans la cuisine de la Joliette. « Ça, c'est pas de la compta. C'est des promesses. » Un « S. » à chaque page jusqu'en avril, puis plus rien. Un « V. » dans les marges. Une ligne rayée et réécrite : « pour le petit », à côté d'un prénom, Vincent.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [
+    {
+     "type": "Knowledge",
+     "cible": 3,
+     "seuil": 2,
+     "libelle": "Comprendre le carnet : connaître 3 quartiers"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "Ta mère demande ce que tu faisais à la Joliette. Tu dis « rien ». C'est ton premier mensonge.",
+     "si": "",
+     "effets": {
+      "foyer": -2,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Le soir, un numéro inconnu sur le Fil : « Bon anniversaire. On parlera de Serge en janvier. »",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 500,
+    "capacite": 0,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c02",
+   "numero": 2,
+   "titre": "Le représentant",
+   "partie": "Avant la campagne",
+   "lieu": "Une brasserie de la Joliette",
+   "illustration": "c02",
+   "ageMin": 18,
+   "semainesMin": 4,
+   "ouverture": [
+    {
+     "texte": "Walid est revenu. Maigri. Il reprend le canapé et ne dit pas où il était.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "La veille du rendez-vous, Walid rentre l'arcade ouverte. Il ne dit pas pourquoi. Tu comprends que c'est pour toi.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 5,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Midi, à l'heure des employés de bureau. Le Notaire a déjà payé les cafés. Il dit « nous », jamais « je ». Il réclame tout de suite une partie des avances : l'argent de Serge a nourri des affaires qui n'ont rien rendu. Il glisse qu'il connaît les horaires de ta mère. Tes genoux tremblent sous la table.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "d1-notaire",
+    "question": "Le Notaire attend ta réponse. Les avances, maintenant.",
+    "options": [
+     {
+      "libelle": "Refuser",
+      "texte": "Tu refuses de payer avant de savoir qui a touché. Le Notaire sourit, se lève, laisse un pourboire. Trois jours plus tard, un monsieur bien habillé demande à Madame Zohra si le petit d'en face va bien.",
+      "drapeau": "refus-notaire",
+      "livre": true,
+      "effets": {
+       "foyer": -3,
+       "usure": 0,
+       "exposition": 8,
+       "casier": 0,
+       "pression": 0,
+       "dettePerso": 0,
+       "argent": 0,
+       "capacite": 0,
+       "ouvrirZone": false
+      }
+     },
+     {
+      "libelle": "Payer une partie",
+      "texte": "Tu poses ce que tu as. Le Notaire compte sans regarder. « C'est un début. » Tu viens d'apprendre deux choses : la dette se paie, et elle ne s'arrête jamais.",
+      "drapeau": "paye-notaire",
+      "livre": false,
+      "effets": {
+       "foyer": 0,
+       "usure": 0,
+       "exposition": 0,
+       "casier": 0,
+       "pression": -5,
+       "dettePerso": 0,
+       "argent": -2500,
+       "capacite": 0,
+       "ouvrirZone": false
+      }
+     }
+    ]
+   },
+   "objectifs": [
+    {
+     "type": "OpenCharbons",
+     "cible": 2,
+     "seuil": 0,
+     "libelle": "Tenir deux charbons"
+    },
+    {
+     "type": "Operators",
+     "cible": 3,
+     "seuil": 0,
+     "libelle": "Garder trois opérateurs"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "Roger Mazet, docker retraité, ancien compagnon de Lucien, t'attend en bas de l'immeuble. Il connaît les financeurs. Il peut obtenir du temps, si tu reprends ce que tenait Serge, pour que personne ne se serve sur ta famille.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Ta mère : « Je t'en demande pas beaucoup. Juste de rentrer. » Walid : « Pas toi. » Tu as dit oui.",
+     "si": "",
+     "effets": {
+      "foyer": -5,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Le lendemain matin, sur la table, le mot dit seulement : « Pain. »",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 0,
+    "capacite": 1,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c03",
+   "numero": 3,
+   "titre": "L'homme qui connaissait Lucien",
+   "partie": "Acte II · Les rois du béton",
+   "lieu": "Les Goudes, hors saison",
+   "illustration": "c03",
+   "ageMin": 19,
+   "semainesMin": 6,
+   "ouverture": [
+    {
+     "texte": "Un numéro inconnu. Un vieux pêcheur, Jean-Mi Roustan, ancien voisin de Lucien. Rendez-vous aux Goudes, sous la pluie, dans un restaurant aux chaises retournées.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Il sort des photos d'une pochette de pharmacie. Un homme jeune avec quatre autres. « C'est ton père. Vincent Rouvier. Tu lui ressembles. » Lucien avait compris trop tard ce qui se préparait.",
+     "si": "",
+     "effets": {
+      "foyer": -3,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [
+    {
+     "type": "Treasury",
+     "cible": 8000,
+     "seuil": 0,
+     "libelle": "Une caisse de 8 000 €"
+    },
+    {
+     "type": "SecuredQuarters",
+     "cible": 1,
+     "seuil": 0,
+     "libelle": "Verrouiller ta base"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "Tu poses la photo devant ta mère. Elle la retourne contre la table : « Pas maintenant. » Elle t'a menti sur ton père. Tu ne lui parles pas pendant une semaine.",
+     "si": "",
+     "effets": {
+      "foyer": -3,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 0,
+    "capacite": 0,
+    "ouvrirZone": true
+   }
+  },
+  {
+   "id": "c04",
+   "numero": 4,
+   "titre": "Les deux Marseille",
+   "partie": "Acte II · Les rois du béton",
+   "lieu": "Saint-Mauront · Saint-Julien",
+   "illustration": "c04",
+   "ageMin": 20,
+   "semainesMin": 6,
+   "ouverture": [
+    {
+     "texte": "Kader, dit Tampon, a disparu. Il était trois fois dans le carnet, à côté du nom de Serge. La Compagnie et Tramontane s'accusent.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 3,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Un garçon de dix-neuf ans meurt sur un parking. Marche blanche, son visage peint sur un mur. À la radio du quartier, sa mère demande qu'on arrête de dire « connu des services ».",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Tigran Hovsepian te convoque dans l'arrière-salle du vieux café de Saint-Julien où la Compagnie est née. Il veut voir « celui qui ramasse les restes de Lucien ». Ta seule monnaie, c'est le carnet : tu sais qui doit quoi, y compris chez lui. Tu ne choisis aucun camp.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [
+    {
+     "type": "Territory",
+     "cible": 10,
+     "seuil": 0,
+     "libelle": "Tenir 10 % de la ville"
+    },
+    {
+     "type": "OpenCharbons",
+     "cible": 4,
+     "seuil": 0,
+     "libelle": "Tenir quatre charbons"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "Walid est interpellé lors d'une descente et placé en détention aux Baumettes. Ta mère prépare le sac de linge. Son avocat, le Velours, est payé par « des amis ».",
+     "si": "",
+     "effets": {
+      "foyer": -5,
+      "usure": 0,
+      "exposition": 5,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 3000,
+    "capacite": 0,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c05",
+   "numero": 5,
+   "titre": "Le premier royaume",
+   "partie": "Acte II · Les rois du béton",
+   "lieu": "Belle de Mai",
+   "illustration": "c05",
+   "ageMin": 21,
+   "semainesMin": 6,
+   "ouverture": [
+    {
+     "texte": "Ilyès Camara, vingt et un ans, ton ami d'enfance, est tué. Prière à la mosquée, puis le corbillard part vers l'aéroport. Il n'aura pas de tombe ici. Rachid aux plus jeunes : « Ceux dont vous voulez la place, ils vont bien. »",
+     "si": "",
+     "effets": {
+      "foyer": -3,
+      "usure": 5,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Sur le Fil, une photo floue de toi et le mot « balance ». Deux heures après, ta mère a la capture. Tigran se porte garant de toi devant tout le monde. Maintenant, tu lui dois quelque chose.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 5,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Nabil, le grand frère d'Ilyès, t'attend dans la cage d'escalier. Il veut un nom. Il veut y aller ce soir.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "d2-nabil",
+    "question": "Nabil veut venger son frère cette nuit.",
+    "options": [
+     {
+      "libelle": "Le retenir",
+      "texte": "Tu le tiens contre le mur jusqu'à ce qu'il pleure. Il ne fera rien cette nuit. Il ne te le pardonnera jamais.",
+      "drapeau": "nabil-retenu",
+      "livre": true,
+      "effets": {
+       "foyer": 0,
+       "usure": 0,
+       "exposition": 0,
+       "casier": 0,
+       "pression": -3,
+       "dettePerso": 0,
+       "argent": 0,
+       "capacite": 0,
+       "ouvrirZone": false
+      }
+     },
+     {
+      "libelle": "Le laisser faire",
+      "texte": "Tu ne dis rien. Deux nuits plus tard, un garçon de Tramontane est blessé. Nabil est interpellé le surlendemain. Sa mère n'a plus un seul fils dehors.",
+      "drapeau": "nabil-venge",
+      "livre": false,
+      "effets": {
+       "foyer": 0,
+       "usure": 0,
+       "exposition": 5,
+       "casier": 3,
+       "pression": 10,
+       "dettePerso": 0,
+       "argent": 0,
+       "capacite": 0,
+       "ouvrirZone": false
+      }
+     }
+    ]
+   },
+   "objectifs": [
+    {
+     "type": "Operators",
+     "cible": 4,
+     "seuil": 0,
+     "libelle": "Quatre opérateurs"
+    },
+    {
+     "type": "QuartersHeld",
+     "cible": 4,
+     "seuil": 50,
+     "libelle": "Tenir 4 quartiers (contrôle 50 %)"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "« V. », c'est le Velours, l'ancien avocat de Lucien. Sa société immobilière a reçu des biens qui n'auraient jamais dû lui revenir.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Sab te rejoint. Rachid ne te serre plus la main.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 0,
+    "capacite": 1,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c06",
+   "numero": 6,
+   "titre": "Les quatre hommes",
+   "partie": "Acte II · Les rois du béton",
+   "lieu": "Saint-Mauront · La Rose",
+   "illustration": "c06",
+   "ageMin": 23,
+   "semainesMin": 8,
+   "ouverture": [
+    {
+     "texte": "Quatre noms derrière l'accident de ton père : Castellan, qui tenait le cordon ; Mercadal, qui démolit et construit ; le Ruban, qui signe ; Esposito, qui a remorqué la voiture.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Madeleine te demande ce que tu sais sur la dette de son mari. Tu mens.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [
+    {
+     "type": "Knowledge",
+     "cible": 10,
+     "seuil": 2,
+     "libelle": "Remonter les noms : connaître 10 quartiers"
+    },
+    {
+     "type": "Treasury",
+     "cible": 15000,
+     "seuil": 0,
+     "libelle": "Une caisse de 15 000 €"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "La Rose, canicule, l'ascenseur en panne. Esposito, sous bracelet dans un studio, ment, se protège, puis parle par morceaux : l'accident de ton père n'en était pas un.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Esposito est mort. « Le cœur », dit-on. Personne n'y croit. L'aumônier Hadj Ismaël, qui le visitait en détention, te remet une enveloppe à ton nom.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Parloir aux Baumettes. Walid a maigri. Ta mère a mis ses habits du dimanche.",
+     "si": "!flag:nabil-venge",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Parloir aux Baumettes. Walid a maigri. Dans la file, la mère de Nabil fait semblant de ne pas te voir.",
+     "si": "flag:nabil-venge",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 0,
+    "capacite": 0,
+    "ouvrirZone": true
+   }
+  },
+  {
+   "id": "c07",
+   "numero": 7,
+   "titre": "Le sang sur les façades",
+   "partie": "Acte II · Les rois du béton",
+   "lieu": "Saint-Marcel · hôpital Nord",
+   "illustration": "c07",
+   "ageMin": 25,
+   "semainesMin": 4,
+   "ouverture": [
+    {
+     "texte": "Semaine noire. Un ministre parle de « reconquête » ; des renforts, des dizaines d'interpellations. Dix jours plus tard, la boulangère voit les mêmes allées et venues au même coin.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 5,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [
+    {
+     "type": "Territory",
+     "cible": 18,
+     "seuil": 0,
+     "libelle": "Tenir 18 % de la ville"
+    },
+    {
+     "type": "SecuredQuarters",
+     "cible": 3,
+     "seuil": 0,
+     "libelle": "Verrouiller trois quartiers"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "Nabil est passé chez Tramontane. « J'ai déjà enterré un frère pour toi. Ma mère en a plus qu'un. » C'est sa parole qui a donné le garage de Gaëtan.",
+     "si": "flag:nabil-retenu",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Nabil est aux Baumettes. C'est un cousin à qui tu avais refusé une place qui a donné le garage de Gaëtan.",
+     "si": "!flag:nabil-retenu",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Saint-Marcel. Toine, qui travaille au garage, était à côté de toi. Urgences de l'hôpital Nord, la nuit. La police prend toutes les identités, la tienne aussi. Sa mère ne te parle pas. Trois jours plus tard, elle te demande si tu as mangé.",
+     "si": "",
+     "effets": {
+      "foyer": -8,
+      "usure": 8,
+      "exposition": 5,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 4000,
+    "capacite": 0,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c08",
+   "numero": 8,
+   "titre": "Le prix de la vérité",
+   "partie": "Acte II · Les rois du béton",
+   "lieu": "L'Évêché · le palais de justice",
+   "illustration": "c08",
+   "ageMin": 25,
+   "semainesMin": 4,
+   "ouverture": [
+    {
+     "texte": "Avec l'enveloppe d'Esposito, tu pièges Castellan. Il lâche un nom : Mercadal.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Madeleine te remet une lettre de Lucien trouvée dans ses papiers. Il croyait te protéger de ce monde. Il n'a fait que retarder le moment où ce monde viendrait te chercher. Le soir même, ta mère avoue.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Maître Benhamou, sans lever les yeux du dossier : « Vous avez jusqu'à vingt-huit ans pour faire reconnaître votre père. Pas d'analyse possible sur un mort. »",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Six heures du matin. Quatre jours de garde à vue à l'Évêché : banc en béton, ni lacets ni ceinture. Dans le couloir, le Velours t'attend et te tend sa carte.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "d3-avocat",
+    "question": "Qui te défend ?",
+    "options": [
+     {
+      "libelle": "Maître Benhamou",
+      "texte": "Tu laisses la carte du Velours sur la table. Benhamou arrive le deuxième jour. Tu ressors sous contrôle judiciaire, et tu ne dois rien à personne.",
+      "drapeau": "benhamou",
+      "livre": true,
+      "effets": {
+       "foyer": 0,
+       "usure": 0,
+       "exposition": 0,
+       "casier": 5,
+       "pression": 0,
+       "dettePerso": 3000,
+       "argent": 0,
+       "capacite": 0,
+       "ouvrirZone": false
+      }
+     },
+     {
+      "libelle": "Le Velours",
+      "texte": "Tu prends la carte. Tu sors le soir même. Dans la voiture, le Velours dit seulement : « Nos amis sont contents. » Tu viens de changer de propriétaire.",
+      "drapeau": "velours",
+      "livre": false,
+      "effets": {
+       "foyer": 0,
+       "usure": 0,
+       "exposition": 0,
+       "casier": 1,
+       "pression": -5,
+       "dettePerso": 0,
+       "argent": 0,
+       "capacite": 0,
+       "ouvrirZone": false
+      }
+     }
+    ]
+   },
+   "objectifs": [
+    {
+     "type": "Treasury",
+     "cible": 20000,
+     "seuil": 0,
+     "libelle": "Payer la procédure : 20 000 €"
+    },
+    {
+     "type": "Operators",
+     "cible": 5,
+     "seuil": 0,
+     "libelle": "Cinq opérateurs"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "Le Ruban est mis en examen après un article dans Le Fanal. Prisca Ndoye, enquêtrice financière, a ton nom sur son bureau.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 0,
+    "capacite": 0,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c09",
+   "numero": 9,
+   "titre": "La chambre 214",
+   "partie": "Partie IV · Le trône de Marseille",
+   "lieu": "Centre de rééducation · Belle de Mai",
+   "illustration": "c09",
+   "ageMin": 26,
+   "semainesMin": 10,
+   "ouverture": [
+    {
+     "texte": "La mère de Toine appelle, pas l'hôpital : tu n'es pas de la famille. Il s'est réveillé. Paralysé d'un côté, il parle lentement : « Qu'est-ce que t'as fait ? » « J'ai essayé de comprendre. Maintenant je suis dedans. »",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Lina Bouzid, l'orthophoniste, lui réapprend le mot « mer ». Tu reviens chaque semaine. Pour lui, puis pour elle.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Ta mère est fatiguée, les jambes enflées. Elle continue les ménages.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [
+    {
+     "type": "ActiveFluxes",
+     "cible": 1,
+     "seuil": 0,
+     "libelle": "Ouvrir un premier flux"
+    },
+    {
+     "type": "Territory",
+     "cible": 25,
+     "seuil": 0,
+     "libelle": "Tenir un quart de la ville"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "Les reins. Ta mère refuse l'appartement du 8e : « Mes morts sont ici, mon coiffeur est ici. » Pour la dialyse, elle prend le véhicule sanitaire avec « ses collègues », pas ton taxi.",
+     "si": "",
+     "effets": {
+      "foyer": -5,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Le tribunal reconnaît Vincent Rouvier comme ton père. Castellan est mort avant son procès.",
+     "si": "flag:benhamou",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "L'audience est renvoyée deux fois : le Velours a d'autres priorités. Le tribunal finit quand même par reconnaître Vincent Rouvier comme ton père. Castellan est mort avant son procès.",
+     "si": "!flag:benhamou",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Walid est sorti. Il ne parle pas de dedans. Toine est revenu au garage tenir un tournevis.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Sab, chez Madeleine : la dette a grossi. Elle est faite pour ne jamais s'éteindre.",
+     "si": "!flag:paye-notaire",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Sab, chez Madeleine : la dette a grossi plus vite que les autres. Tu as montré que tu paies.",
+     "si": "flag:paye-notaire",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 2000,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Prisca Ndoye : « Votre voiture, c'est un leasing ? Au nom de qui ? »",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 3,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 0,
+    "capacite": 1,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c10",
+   "numero": 10,
+   "titre": "La grande réunion",
+   "partie": "Partie IV · Le trône de Marseille",
+   "lieu": "Un mariage à l'Estaque",
+   "illustration": "c10",
+   "ageMin": 30,
+   "semainesMin": 8,
+   "ouverture": [
+    {
+     "texte": "Le mariage de la nièce de Rosalie, à l'Estaque. En marge de la fête, une dizaine de personnes veulent arrêter une guerre qui coûte trop cher. Tu leur dis que ce sont les petits et les familles qui paient.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Sab pose une feuille sur la nappe : le même argent a financé la Compagnie et Tramontane depuis le début.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Le Fil sonne. Une voix que personne n'a jamais vue : « Je ne vends rien. Je loue le temps des autres. » Rosalie te regarde : « Tu es déjà des nôtres. »",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [
+    {
+     "type": "Territory",
+     "cible": 35,
+     "seuil": 0,
+     "libelle": "Tenir 35 % de la ville"
+    },
+    {
+     "type": "SecuredQuarters",
+     "cible": 6,
+     "seuil": 0,
+     "libelle": "Verrouiller six quartiers"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "Tonio Ferrara est mort. Les semaines de vengeance commencent.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 5,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Vespa, un des anciens de Tramontane, est arrêté au petit matin et transféré loin de Marseille. On dit que c'est toi qui l'as donné. Tu ne démens pas.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 5,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Ta mère rechute.",
+     "si": "",
+     "effets": {
+      "foyer": -5,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 8000,
+    "capacite": 0,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c11",
+   "numero": 11,
+   "titre": "Le dernier héritage",
+   "partie": "Partie IV · Le trône de Marseille",
+   "lieu": "Un parking · la cour d'Aix · Saint-Mauront",
+   "illustration": "c11",
+   "ageMin": 33,
+   "semainesMin": 8,
+   "ouverture": [
+    {
+     "texte": "Un parking de Mercadal, sous une caméra. Les deux le savent ; personne ne lève la main. Il reconnaît une partie : Lucien a essayé de sauver ton père, il est arrivé trop tard. Puis : « Tu es devenu nous. »",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [
+    {
+     "type": "Treasury",
+     "cible": 40000,
+     "seuil": 0,
+     "libelle": "Une caisse de 40 000 €"
+    },
+    {
+     "type": "Territory",
+     "cible": 40,
+     "seuil": 0,
+     "libelle": "Tenir 40 % de la ville"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "Cour d'Aix : l'arrêt est lu en trois minutes, après des années. Les biens revendus sont perdus, une partie est gelée par l'enquête. Au pénal, la mort de ton père est prescrite. Tu récupères ce qui reste.",
+     "si": "flag:benhamou",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 30000,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Cour d'Aix : l'arrêt est lu en trois minutes. Les biens revendus sont perdus, une partie est gelée, et le Velours a pris sa part. Au pénal, la mort de ton père est prescrite.",
+     "si": "!flag:benhamou",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 10000,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Dans la maison de la famille vit encore Mme Ferrand, quatre-vingt-quatre ans, sous un très vieux bail. Elle te sert un café : « Votre père s'asseyait là. » Tu ne l'expulses pas.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Tu dis enfin la vérité à Madeleine. Elle ne pleure pas. Elle dit : « Merci de ne plus mentir. »",
+     "si": "",
+     "effets": {
+      "foyer": 3,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 0,
+    "capacite": 0,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c12",
+   "numero": 12,
+   "titre": "Une seule ville",
+   "partie": "Partie V · Le patron de Marseille",
+   "lieu": "Saint-Pierre",
+   "illustration": "c12",
+   "ageMin": 35,
+   "semainesMin": 8,
+   "ouverture": [
+    {
+     "texte": "L'enquête de Prisca aboutit. Sab prend la peine. Elle se tait.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Ta mère est morte pendant que tu étais dedans. Quarante minutes sous escorte à Saint-Pierre ; l'escorte reste au fond de l'église. Walid tient le cordon. Madame Zohra te touche la main. Une gerbe signée « A. ».",
+     "si": "detenu",
+     "effets": {
+      "foyer": -15,
+      "usure": 10,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Ta mère est morte. Toute la rue est venue, pour elle. Walid tient le cordon. Madame Zohra te touche la main ; personne d'autre n'ose. Le prêtre dit son prénom, jamais le tien. Une gerbe signée « A. ».",
+     "si": "libre",
+     "effets": {
+      "foyer": -15,
+      "usure": 10,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [
+    {
+     "type": "Territory",
+     "cible": 50,
+     "seuil": 0,
+     "libelle": "Tenir la moitié de la ville"
+    }
+   ],
+   "cloture": [
+    {
+     "texte": "On t'appelle désormais pour qu'une guerre s'arrête. Un jeune te dit qu'il veut réussir comme toi. Tu lui fais la liste de ceux qui t'ont accompagné.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 10000,
+    "capacite": 0,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c13",
+   "numero": 13,
+   "titre": "Le dernier royaume",
+   "partie": "Partie V · Le patron de Marseille",
+   "lieu": "Un bureau sans enseigne, la Joliette",
+   "illustration": "c13",
+   "ageMin": 37,
+   "semainesMin": 6,
+   "ouverture": [
+    {
+     "texte": "L'Armateur est tombé à l'étranger : avoirs gelés, trente secondes à la radio entre la météo et l'OM. Ses locataires cherchent un propriétaire.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Le Notaire pose une clé sur la table, celle de son bureau de la Joliette. « Maintenant, c'est vous qu'on rembourse. »",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "d4-cle",
+    "question": "La clé du Notaire est sur la table.",
+    "options": [
+     {
+      "libelle": "Prendre la clé",
+      "texte": "Tu prends la clé. Le bureau sent le tabac froid. Tu ne tiens aucune rue : la Compagnie et Tramontane te doivent de l'argent. Tu loues le temps des autres.",
+      "drapeau": "cle",
+      "livre": true,
+      "effets": {
+       "foyer": -5,
+       "usure": 0,
+       "exposition": 0,
+       "casier": 0,
+       "pression": 10,
+       "dettePerso": 0,
+       "argent": 20000,
+       "capacite": 0,
+       "ouvrirZone": false
+      }
+     },
+     {
+      "libelle": "Laisser la clé",
+      "texte": "Tu laisses la clé sur la table. Le Notaire la reprend sans un mot. Quelqu'un d'autre louera le temps des autres. Toi, tu rentres à pied.",
+      "drapeau": "sans-cle",
+      "livre": false,
+      "effets": {
+       "foyer": 10,
+       "usure": 0,
+       "exposition": 0,
+       "casier": 0,
+       "pression": -10,
+       "dettePerso": 0,
+       "argent": 0,
+       "capacite": 0,
+       "ouvrirZone": false
+      }
+     }
+    ]
+   },
+   "objectifs": [],
+   "cloture": [
+    {
+     "texte": "Toine est mort seul chez lui, une crise dans la nuit, douze ans après la balle. Lina l'a trouvé. Le dossier est rouvert, tu es réentendu.",
+     "si": "",
+     "effets": {
+      "foyer": -10,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 3,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Lina est partie.",
+     "si": "couple",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Ton dossier part à Paris, au parquet national.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 0,
+    "capacite": 0,
+    "ouvrirZone": false
+   }
+  },
+  {
+   "id": "c14",
+   "numero": 14,
+   "titre": "Marseille n'oublie pas",
+   "partie": "Épilogue",
+   "lieu": "Saint-Pierre · Belle de Mai",
+   "illustration": "c14",
+   "ageMin": 38,
+   "semainesMin": 0,
+   "ouverture": [
+    {
+     "texte": "Toussaint à Saint-Pierre. Toine d'abord, puis Lucien. Tu passes devant la tombe de ta mère sans t'arrêter, puis tu reviens. Madeleine t'attendait. Elle te rend la photo de ton père.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Un garçon de vingt-deux ans veut savoir comment on devient toi. « Le pouvoir, c'est pas seulement faire baisser les yeux aux autres. C'est aussi plus pouvoir regarder les tiens dans les yeux. » Il ne comprend pas encore.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Soir de match. Le Vélodrome au loin, le bus de nuit, la Bonne Mère allumée. Sur ton bureau, une convocation. Le Fil vibre : un message de Vespa, depuis sa cellule. Rien ne s'arrête.",
+     "si": "flag:cle",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Soir de match. Le Vélodrome au loin, le bus de nuit, la Bonne Mère allumée. Tu n'as pas de bureau. Le Fil vibre quand même. Rien ne s'arrête.",
+     "si": "!flag:cle",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "Marseille ne dort jamais. Marseille n'oublie jamais. Et désormais, Marseille connaît ton nom.",
+     "si": "flag:cle",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    },
+    {
+     "texte": "On voulait tous sortir du quartier. Finalement, c'est le quartier qui nous a jamais quittés.",
+     "si": "",
+     "effets": {
+      "foyer": 0,
+      "usure": 0,
+      "exposition": 0,
+      "casier": 0,
+      "pression": 0,
+      "dettePerso": 0,
+      "argent": 0,
+      "capacite": 0,
+      "ouvrirZone": false
+     }
+    }
+   ],
+   "decision": {
+    "id": "",
+    "question": "",
+    "options": []
+   },
+   "objectifs": [],
+   "cloture": [],
+   "recompense": {
+    "foyer": 0,
+    "usure": 0,
+    "exposition": 0,
+    "casier": 0,
+    "pression": 0,
+    "dettePerso": 0,
+    "argent": 0,
+    "capacite": 0,
+    "ouvrirZone": false
+   }
+  }
+ ]
+}

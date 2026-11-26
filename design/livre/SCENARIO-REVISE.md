@@ -195,3 +195,6 @@ Noms repris des factions déjà inventées pour le jeu (`05`), pour que le livre
 - La vérification des **points de droit** par un avocat (filiation et délai de 28 ans, ADN post mortem, prescription, détention provisoire, nullité).
 - Une vérification des **noms inventés** (homonymes réels).
 - Côté jeu (hors livre) : dans `03-prompts-illustrations.md`, « le Notaire » est un homme de 34 ans de la Compagnie ; dans le livre, c'est un homme d'une soixantaine d'années au service de l'Armateur. Renommer l'un des deux.
+
+## 12. Le livre dans le jeu
+Le jeu est découpé en 15 chapitres jouables tirés de ce scénario (`../28-recit-dans-le-jeu.md`). Il propose **4 décisions clés** : le Notaire (ch. 8), Nabil (ch. 11), l'avocat (ch. 17), la clé (ch. 25). **Le livre suit toujours la même option** : il refuse de payer, retient Nabil, prend Maître Benhamou et prend la clé. Les autres options n'existent que dans le jeu ; elles ne changent pas le livre.

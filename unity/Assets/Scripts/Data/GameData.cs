@@ -12,7 +12,7 @@ namespace Marseille.Data
     public struct GameData
     {
         /// <summary>Version actuelle du format (2 : ombre, peur, population ; 3 : façades ; 4 : hiérarchie ; 5 : conséquences de la vie).</summary>
-        public const int CurrentVersion = 6;
+        public const int CurrentVersion = 7;
 
         /// <summary>Version du format, pour les migrations de sauvegarde.</summary>
         public int saveVersion;
@@ -83,7 +83,7 @@ namespace Marseille.Data
         /// <summary>Conséquences de la vie : casier, usure, foyer, justice, réputation (version 5).</summary>
         public ConsequenceData life;
 
-        /// <summary>Temps forts du livre déjà racontés (version 6, design/28-recit-dans-le-jeu.md).</summary>
+        /// <summary>Campagne du livre : chapitre en cours, décisions, scènes en attente (version 7, design/28-recit-dans-le-jeu.md).</summary>
         public StoryState story;
 
         /// <summary>Crée une sauvegarde vide avec toutes ses listes initialisées.</summary>

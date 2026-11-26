@@ -18,7 +18,7 @@ namespace Marseille.Systems
         {
             if (data.indicators.pressure >= config.pressureCollapse) return EndType.Collapse;
             if (data.zeroTreasuryCycles >= config.bankruptcyCycles) return EndType.Bankruptcy;
-            if (data.indicators.territory >= config.victoryTerritory && data.indicators.treasury > 0f) return EndType.Victory;
+            if (data.indicators.territory >= config.victoryTerritory && data.indicators.treasury > 0f && StoryRules.AllowsVictory(data, config)) return EndType.Victory;
             if (OperatorRules.ActiveCount(data) == 0 && data.indicators.treasury < CheapestRecruit(config)) return EndType.Bankruptcy;
             if (cycle >= config.MaxCycles) return EndType.TimeOut;
             return EndType.None;

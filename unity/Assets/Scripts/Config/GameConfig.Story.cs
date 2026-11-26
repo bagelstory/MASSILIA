@@ -8,13 +8,11 @@ namespace Marseille.Config
     public partial class GameConfig
     {
         [Header("Récit")]
-        [Tooltip("Raconter les temps forts du livre dans le journal.")]
+        [Tooltip("Campagne du livre : la partie avance de chapitre en chapitre (Resources/Data/chapitres.json).")]
         public bool storyEnabled = true;
-        [Tooltip("Nombre maximal de temps forts racontés par semaine (les autres attendent la suivante).")]
-        [Min(1)] public int storyMaxPerCycle = 2;
-        [Tooltip("Un temps fort en retard de plus de N semaines est sauté sans bruit (ancienne sauvegarde reprise en cours de vie).")]
-        [Min(1)] public int storyStaleCycles = 8;
-        [Tooltip("Multiplicateur des effets du récit sur les jauges (0 = récit sans effet).")]
+        [Tooltip("La victoire au territoire n'est déclarée que si le joueur a pris la clé du Notaire (fin « Le Dernier Royaume »).")]
+        public bool storyGatesVictory = true;
+        [Tooltip("Multiplicateur des effets du livre sur les jauges de vie et la pression (0 = sans effet). L'argent et la capacité ne sont pas multipliés.")]
         [Range(0f, 2f)] public float storyEffectScale = 1f;
     }
 }

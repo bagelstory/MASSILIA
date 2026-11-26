@@ -39,7 +39,7 @@ Dépôt : `bagelstory/MASSILIA`, branche `j1`. Moteur : **Unity 2022.3 LTS, C#**
 | `26-entites-connues.md` | 24 lieux et institutions connus de Marseille comme décor + registre de réalisme (15 règles). |
 | `27-le-livre.md` | **Le livre du jeu** : le scénario écrit à deux comme un roman, sans toucher au jeu (pas de QCM). Structure et début du prologue. |
 | `livre/` | **Dossier pour l'auteur du livre (ChatGPT ou autre)** : commence par `livre/00-COMMENCE-ICI.md` ; `livre/DOSSIER-COMPLET.md` réunit tout en un fichier ; `livre/DOSSIER-NARRATIF-INTEGRAL.md` est la consolidation du 26 novembre (QCM, héritage, « Le Dernier Royaume ») et fait foi. |
-| `28-recit-dans-le-jeu.md` | **Le récit dans le jeu** : les 56 temps forts du livre racontés dans le journal (catégorie « Récit ») à l'âge prévu, sans choix, avec conditions et textes de rechange. |
+| `28-recit-dans-le-jeu.md` | **Le livre au cœur du jeu** : la partie avance en 15 chapitres avec objectifs de gestion, scènes plein écran, 4 décisions clés ; la victoire exige la clé du Notaire. |
 | `BRAINSTORM.txt` | Carnet vivant : directions, idées en vrac, questions ouvertes. À compléter à chaque séance. |
 | `14-fusion-v6.md` | Fusion avec le dossier V6 « MARSEILLE » (`ref/MARSEILLE_GDD_V6.txt`) : prologue à 16-17 ans sans gestion, puis campagne CHOUF dès 18 ans. |
 | `09-campagne-marseille.md` | Ancienne campagne (remplacée) : seuls le tempo et les rangs restent valables. |
@@ -49,8 +49,8 @@ Dépôt : `bagelstory/MASSILIA`, branche `j1`. Moteur : **Unity 2022.3 LTS, C#**
 - **Contraintes** : uGUI construit dans le code, pas de TextMeshPro, pas de coroutines, fichiers ≤ 200 lignes, sauvegarde `JsonUtility` (pas de dictionnaires), chiffres dans le `GameConfig` (ScriptableObject).
 - **Cycle** : 1 cycle = 1 semaine. Chaque système implémente `ICycleSystem`. Ordre : Operator, Territory, FactionAI, Flux, **Hierarchy**, Economy, Indicator, **Shadow**, Consequence, **Facade**, GameEvent, Quest, **Story**, EndCondition (`GameManager.Systems.cs`).
 - **Structs avec listes** : copier, modifier, réaffecter. Enums sérialisés en entiers : **ajouter à la fin seulement**.
-- **Sauvegarde** : version courante 6 (`GameData.CurrentVersion`), migrations dans `SaveManager.Migrate`.
-- **Déjà codé (non compilé)** : Ordre et Dette de sang, Parloir (Baumettes, quartier 901), Terreur, argent sale et « Placer l'argent », jauge Ombre (voile noir), **façades** (7 secteurs, plausibilité, Éveil, fermer ; v1 de `13`), voir `Systems/Shadow*.cs`, `Systems/Facade*.cs`, **hiérarchie** (postes des charbons, chef d'arrondissement : `Systems/Crew*.cs`, `HierarchySystem.cs`, v1 de `15`), `Config/GameConfig.Shadow.cs`, `UI/ShadowVeil.cs`, **récit du livre** (`Systems/Story*.cs`, `Resources/Data/recit.json`, `28`).
+- **Sauvegarde** : version courante 7 (`GameData.CurrentVersion`), migrations dans `SaveManager.Migrate`.
+- **Déjà codé (non compilé)** : Ordre et Dette de sang, Parloir (Baumettes, quartier 901), Terreur, argent sale et « Placer l'argent », jauge Ombre (voile noir), **façades** (7 secteurs, plausibilité, Éveil, fermer ; v1 de `13`), voir `Systems/Shadow*.cs`, `Systems/Facade*.cs`, **hiérarchie** (postes des charbons, chef d'arrondissement : `Systems/Crew*.cs`, `HierarchySystem.cs`, v1 de `15`), `Config/GameConfig.Shadow.cs`, `UI/ShadowVeil.cs`, **campagne du livre** (`Systems/Story*.cs`, `UI/StoryOverlay.cs`, `Resources/Data/chapitres.json`, `tools/chapitres.py`, `28`).
 - **Pas encore codé** : fin de « sécuriser puis partir », pression de police par zone, écran de fin de semaine, campagne JSON, carrefours, nouvelles fins, Canaux (`12`), événements de façade (15) et gérant de façade (`13`).
 
 ## Priorités

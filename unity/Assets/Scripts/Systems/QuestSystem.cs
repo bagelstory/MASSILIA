@@ -35,7 +35,7 @@ namespace Marseille.Systems
                                 + (q.rewardCapacity > 0 ? " (capacité +" + q.rewardCapacity + ")" : "");
                 if (q.zoneToUnlock != Owners.None)
                 {
-                    UnlockZone(ref data, q.zoneToUnlock, c, context);
+                    UnlockZone(ref data, q.zoneToUnlock, c, t => context.Log(t, JournalType.Gain));
                     zoneOpened = true;
                     reward += " : zone ouverte";
                 }
@@ -48,8 +48,8 @@ namespace Marseille.Systems
         /// <param name="data">Partie.</param>
         /// <param name="zoneId">Zone.</param>
         /// <param name="c">Configuration.</param>
-        /// <param name="context">Contexte.</param>
-        private static void UnlockZone(ref GameData data, int zoneId, GameConfig c, CycleContext context)
+        /// <param name="log">Écriture dans le journal (utilisé aussi par la campagne du livre, StoryRules).</param>
+        public static void UnlockZone(ref GameData data, int zoneId, GameConfig c, System.Action<string> log)
         {
             int zi = data.IndexOfZone(zoneId);
             if (zi < 0 || data.zones[zi].isUnlocked) return;
@@ -68,7 +68,7 @@ namespace Marseille.Systems
             if ((opened - 1) % c.zoneQuestCapacityEvery == 0)
             {
                 data.capacity++;
-                context.Log("Capacité +1 (" + data.capacity + ").", JournalType.Gain);
+                log("Capacité +1 (" + data.capacity + ").");
             }
         }
     }
