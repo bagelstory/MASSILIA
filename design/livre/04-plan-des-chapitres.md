@@ -1,6 +1,6 @@
 # Plan des chapitres (à écrire un par un)
 
-*Chaque chapitre est une **scène de vie**, pas un menu : on raconte ce qui arrive, pas ce que « le joueur choisit ». Quand une scène de référence offrait des options (dans `22` et `24`), choisis **la version la plus plausible** pour le personnage, ou écris plusieurs lectures dans des chapitres différents. Le jeu n'a ni QCM ni dialogue à options.*
+*Tout est écrit à la **première personne** (« je », protagoniste masculin). Chaque chapitre est une **scène de vie**, pas un menu : on raconte ce qui arrive, pas ce que « le joueur choisit ». Quand une scène de référence offrait des options (dans `22` et `24`), choisis **la version la plus plausible** pour le personnage, ou écris plusieurs lectures dans des chapitres différents. Le jeu n'a ni QCM ni dialogue à options.*
 
 ## Prologue « Le Vide » (16-17 ans, sans tâche criminelle)
 
@@ -11,7 +11,47 @@
 5. **Les Absents** : un adulte ne rentre pas. La famille attend, chacun interprète.
 6. **Le Premier Choix** : trois problèmes le même jour (la mère épuisée, un dossier proposé par la prof, le Vieux Lucien malade qui demande à le voir), un seul traité ; puis la mort du Vieux Lucien. (Raconté comme un choix fait, sans menu.)
 
+## Chapitres 7 et 8 (à écrire, entre le prologue et « Le Dernier Royaume »)
+
+Pas encore rédigés. Ils doivent amener le protagoniste, à partir de 18 ans, jusqu'à la rencontre avec les créanciers, à partir des arbitrages de `DOSSIER-NARRATIF-INTEGRAL.md` (§6 à §8, QCM 25 à 47) : la dette et l'héritage de Lucien, le carnet de comptes, l'associé disparu, la parenté cachée et le père biologique (encore partiels), le représentant unique des créanciers, le refus de payer. Proposer un découpage à l'utilisateur avant d'écrire.
+
+## « Le Dernier Royaume » (chapitres 9 à 28, trajectoire approuvée)
+
+Résumés complets : `DOSSIER-NARRATIF-INTEGRAL.md` §15. À réécrire en roman, à la première personne, sans changer les événements.
+
+**Acte II · Les rois du béton**
+9. **L'homme qui connaissait Lucien** : un inconnu appelle, rendez-vous sous la pluie, photos du père biologique avec quatre hommes.
+10. **Les deux Marseille** : deux organisations, un responsable lié aux deux camps disparaît, représailles ; il refuse de choisir.
+11. **Le premier royaume** : loyautés, intérêts, une trahison, une rumeur, une attaque ; il perd un ami ; les obsèques.
+12. **Les alliances** : on le consulte ; il refuse les deux camps ; les dettes ont financé des intérêts territoriaux.
+13. **Les quatre hommes** : quatre motivations, un seul but ; Lucien trompé, mais pas innocent.
+14. **Le dernier témoin** : il a peur, accepte, meurt avant d'avoir tout dit ; un document refait surface.
+15. **Le sang sur les façades** : la guerre culmine, descentes de police ; un homme qu'il voyait comme un frère passe chez l'adversaire.
+16. **Le père biologique** : les archives, la lettre de Lucien.
+17. **Le prix de la vérité** : la justice rouvre les anciennes affaires ; il est entendu ; son avocat le prévient.
+18. **La chambre 214** : l'ami d'enfance se réveille du coma (identité à confirmer).
+
+**Partie IV · Le trône de Marseille**
+19. **Les absents laissent des places**
+20. **La grande réunion**
+21. **Les derniers adversaires**
+22. **Les quatre manipulateurs, le dernier face-à-face**
+23. **Le dernier héritage** : la lettre du père à un enfant qui n'avait pas encore grandi.
+
+**Partie V · Le patron de Marseille**
+24. **Une seule ville**
+25. **Le dernier royaume**
+
+**Épilogue · Marseille n'oublie pas**
+26. **La dernière visite** : le cimetière, l'ami d'enfance, puis Lucien.
+27. **Le successeur**
+28. **Chouf** : Marseille la nuit, un nouveau message. Phrase finale et phrase emblématique : voir `02-canon.md`.
+
+**À raccorder en écrivant :** les âges (grille ci-dessous), l'Armateur, le Velours, le Notaire et Sab (absents des résumés 9-28 mais à garder), et les personnages de `03-distribution.md`, qui peuvent porter les rôles encore anonymes (l'ami tué au ch. 11, le traître du ch. 15, l'avocat du ch. 17) **seulement si l'utilisateur le valide**.
+
 ## Matière pour les parties I à IV (scènes de référence `E`)
+
+*Les scènes ci-dessous sont de la matière : elles se placent par âge entre les chapitres, peuvent être déplacées ou adaptées, mais ne remplacent pas la trajectoire du « Dernier Royaume ».*
 
 Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24` : compléments). La première ligne en italique donne âge, lieu et personnages.
 
@@ -65,7 +105,7 @@ Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24`
 - **E39 · Je te remplace** — *55 ans · Mazargues (9e) · Bastien Roux (n° 9), Loïc (n° 5)*
 - **E40 · Le dernier repas** — *58 ans · Endoume (7e) · Lina Bouzid ou Yann Delrieu (n° 14, 15 de `21`), Toine Ricard (n° 16)*
 
-### Acte I, jeune adulte (18 à 28 ans)
+### Compléments (`24`), jeune adulte (18 à 28 ans)
 
 - **E41 · Un jour de congé** — *20 ans · Belsunce (1er) · Ève « la Menthe » Santucci (n° 2), Mamadou Sylla (n° 18 de `21`)*
 - **E42 · Le quai** — *21 ans · Saint-Louis (15e) · Tonio Ferrara (n° 3), Roger Mazet (n° 11 de `21`)*
@@ -77,7 +117,7 @@ Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24`
 - **E48 · Ce que le quai a vu** — *27 ans · Saint-Louis (15e) · Tonio Ferrara (n° 3), Roger Mazet (n° 11 de `21`)*
 - **E49 · Le poisson du lundi** — *28 ans · L'Estaque (16e) · Jean-Mi Roustan (n° 5 de `21`), Rosalie Vidal (n° 7), Yann Delrieu (n° 15 de `21`)*
 
-### Acte II, milieu de vie (28 à 38 ans)
+### Compléments (`24`), milieu de vie (28 à 38 ans)
 
 - **E50 · Le bail du club** — *30 ans · Chutes-Lavie (4e) · Djibril « Basse » Camara (n° 10), Gérard « le Syndic » Faure (n° 21)*
 - **E51 · La coopérative** — *31 ans · Frais-Vallon (13e) · Karim Lachaâl (n° 7 de `21`), Mamadou Sylla (n° 18 de `21`), Sofiane « Radio Sof » (n° 23)*
@@ -94,4 +134,4 @@ Les scènes sont classées par acte du fichier source (`22` : trois actes ; `24`
 
 ## Années longues et épilogue
 
-Voir `18` §4.3 (jalons par âge) et §4.5 (fins). L'épilogue « Ce qu'ils sont devenus » donne un paragraphe par visage : arrêté, parti, mort, devenu père, chef, témoin. Les pertes sont écrites, jamais mises en scène.
+L'épilogue du livre est celui du « Dernier Royaume » (chapitres 26 à 28). Les jalons par âge de `18` §4.3 servent à placer les scènes tardives ; l'idée « Ce qu'ils sont devenus » (un paragraphe par visage : arrêté, parti, mort, devenu père, chef, témoin) peut nourrir le chapitre 28 si l'utilisateur le souhaite. Les pertes sont écrites, jamais mises en scène.
